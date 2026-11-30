@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Ethical Pareek — Cyber Security Universe</title>
+<meta name="description" content="Explore Every Domain. Understand Every Layer. Build Your Cybersecurity Future.">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iOCIgZmlsbD0iIzBiMTExNyIvPjxwYXRoIGQ9Ik0yMCA1bDEzIDcuNTAwdjE1TDIwIDM1IDcgMjcuNTAwdi0xNXoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNlZTZmZiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48cGF0aCBkPSJNMTUgMjdWMTNoN2E0LjUwMCA0LjUwMCAwIDAxMCA5aC03IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi40Ii8+PC9zdmc+Cg==">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#05070a;--s1:#0b0f14;--s2:#11171e;--line:#222c36;--text:#f2f6f9;--dim:#aab8c4;--cyan:#3ee6ff;--violet:#9a8cff;--blue:#4c8dff;--ok:#57e3a5;--h:'Space Grotesk',system-ui,sans-serif;--b:Inter,system-ui,sans-serif;--m:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--text);font:17px/1.7 var(--b);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:linear-gradient(#ffffff07 1px,transparent 1px),linear-gradient(90deg,#ffffff07 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 0,#000,transparent 75%)}
+a{color:inherit;text-decoration:none}p{color:var(--dim)}h1,h2,h3,h4{font-family:var(--h);line-height:1.12;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4vw,52px)}h3{font-size:21px}:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.skip{position:fixed;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#000;padding:10px}
+.mono,.kicker,small,kbd{font-family:var(--m)}.kicker{font-size:13px;letter-spacing:.2em;color:var(--cyan);text-transform:uppercase;display:block;margin-bottom:14px}
+#bar{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--cyan);transform-origin:0 0;transform:scaleX(0);z-index:60}
+#nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:22px;padding:12px clamp(16px,4vw,48px);background:#05070ad9;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:11px;align-items:center}.brand b{display:block;font:700 15px/1.2 var(--h);letter-spacing:.08em}.brand small{display:block;font-size:9.5px;color:var(--cyan);letter-spacing:.14em;line-height:1.5}
+#links{display:flex;gap:18px;margin-inline:auto;font-size:14.5px;color:var(--dim)}#links a:hover,#links a.on{color:#fff}#links a.on{box-shadow:0 2px var(--cyan)}
+.tools{display:flex;gap:8px}#menuBtn{display:none}
+button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+.btn,.ghost,.chip{border:1px solid var(--line);background:var(--s1);border-radius:6px;padding:12px 20px;font-weight:600;font-size:14.5px;transition:.2s;display:inline-flex;gap:8px;align-items:center}
+.ghost{padding:7px 12px;font-weight:500}.btn:hover,.ghost:hover,.chip:hover{border-color:var(--cyan)}.btn.pri{background:var(--cyan);color:#001317;border-color:var(--cyan)}.btn.pri:hover{background:#fff}
+.btn.on,.chip.on{border-color:var(--cyan);color:var(--cyan)}.chip{padding:6px 13px;font-size:13.5px;font-weight:500;border-radius:99px}
+kbd{font-size:11px;border:1px solid var(--line);border-radius:3px;padding:0 5px;color:var(--dim)}
+.row{display:flex;flex-wrap:wrap;gap:10px}.wrap{max-width:1380px;margin:auto;padding:70px clamp(16px,4vw,48px)}
+.panel{background:linear-gradient(160deg,#10161ee6,#0a0e13e6);border:1px solid var(--line);border-radius:10px;padding:24px}
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 62px);display:grid;grid-template-columns:1fr 1.15fr;align-items:center;max-width:1560px;margin:auto;padding:30px clamp(16px,4vw,48px)}
+.hero h1{font-size:clamp(46px,6.2vw,104px);line-height:.94;letter-spacing:-.045em}.hero h1 span{display:block;font-size:.42em;color:var(--cyan);letter-spacing:.02em;margin-top:18px;line-height:1.15}
+.hero .lead{font:500 clamp(18px,1.7vw,24px)/1.45 var(--h);color:#fff;margin:28px 0 8px;max-width:520px}.hero .row{margin-top:30px}
+#globe{position:relative;height:min(78svh,760px);min-height:380px}#globe canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
+#tip{position:absolute;pointer-events:none;background:#000e;border:1px solid var(--cyan);border-radius:4px;padding:5px 10px;font:13px var(--m);white-space:nowrap;transform:translate(-50%,-140%)}
+.globeNote{position:absolute;bottom:0;right:0;font:12px var(--m);color:var(--dim)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);background:var(--s1)}.stats div{padding:28px clamp(16px,3vw,40px);border-right:1px solid var(--line)}.stats b{display:block;font:700 clamp(34px,4vw,58px)/1 var(--h);font-variant-numeric:tabular-nums}.stats span{font:12px var(--m);color:var(--dim);letter-spacing:.12em;text-transform:uppercase}
+.ticker{overflow:hidden;border-bottom:1px solid var(--line);white-space:nowrap;padding:13px 0;font:13px var(--m);color:var(--dim)}.ticker div{display:inline-block;animation:tick 90s linear infinite}.ticker i{color:var(--cyan);font-style:normal;margin:0 18px}@keyframes tick{to{transform:translateX(-50%)}}
+/* scroll story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:40px}.stage{position:sticky;top:80px;height:calc(100svh - 100px);display:grid;place-items:center;perspective:1400px}
+.stack{position:relative;width:min(30vw,360px);aspect-ratio:1;transform-style:preserve-3d;transform:rotateX(58deg) rotateZ(-42deg)}
+.layer{position:absolute;inset:0;border:1px solid #3a4a58;background:#0e151dcc;border-radius:14px;transform:translateZ(calc((var(--i) - 2.5)*52px));transition:.55s cubic-bezier(.2,.8,.2,1);display:flex;align-items:flex-end;padding:14px;font:13px var(--m);color:var(--dim);background-image:radial-gradient(#ffffff18 1px,transparent 1.5px);background-size:22px 22px}
+.layer.on{border-color:var(--cyan);color:#fff;background-color:#0b3541ee;transform:translateZ(calc((var(--i) - 2.5)*52px + 26px));box-shadow:0 0 60px #3ee6ff40}
+.step{min-height:70svh;display:flex;flex-direction:column;justify-content:center;opacity:.28;transition:opacity .4s}.step.on{opacity:1}.step p{max-width:480px;margin:14px 0 20px}.step .row a{border-bottom:1px solid var(--cyan);font-size:15px}
+.catlist a{display:grid;grid-template-columns:70px 1fr 2fr auto;gap:18px;align-items:center;padding:24px 8px;border-top:1px solid var(--line);transition:.25s}.catlist a:hover{background:var(--s1);padding-left:22px}.catlist a:hover h3{color:var(--cyan)}.catlist em{font:13px var(--m);color:var(--cyan);font-style:normal}.catlist p{font-size:14px}
+/* lists */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}input,select,textarea{max-width:100%;min-width:0;background:var(--s1);border:1px solid var(--line);border-radius:6px;padding:11px 14px}.filters input{flex:1;min-width:230px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:14px}
+.card{display:flex;flex-direction:column;gap:10px;padding:22px;border:1px solid var(--line);border-radius:10px;background:var(--s1);transition:.25s;content-visibility:auto;contain-intrinsic-size:auto 210px}.card:hover{border-color:var(--cyan);transform:translateY(-4px);background:var(--s2)}.card p{font-size:14.5px;line-height:1.6}.card small{color:var(--dim);font-size:11.5px;margin-top:auto}
+.tag{font:11.5px var(--m);border:1px solid var(--line);border-radius:3px;padding:2px 8px;color:var(--dim)}.tag.ok{color:var(--ok);border-color:var(--ok)}
+/* domain */
+.dhead{border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 80% 0,#12324066,transparent 60%)}.dhead h1{font-size:clamp(38px,5.6vw,84px);max-width:1000px}.dhead .row{margin-top:24px}
+.doc{display:grid;grid-template-columns:240px minmax(0,860px);gap:60px;justify-content:center}
+.toc{position:sticky;top:90px;align-self:start;max-height:calc(100svh - 110px);overflow:auto;font-size:13.5px;border-left:1px solid var(--line)}.toc button{display:block;background:none;border:0;text-align:left;padding:5px 14px;color:var(--dim);border-left:2px solid transparent;margin-left:-1px;width:100%}.toc button.on{color:#fff;border-color:var(--cyan)}
+.sec{padding:44px 0;border-bottom:1px solid var(--line)}.sec>h2{font-size:clamp(24px,2.6vw,34px);margin-bottom:20px}.sec>h2 em{font:14px var(--m);color:var(--cyan);font-style:normal;margin-right:14px}
+.sec ul,.sec ol{padding-left:22px;color:var(--dim)}.sec li{margin:7px 0}.sec li b,.sec td b{color:#fff}.analogy{font:500 clamp(21px,2.2vw,28px)/1.45 var(--h);color:#fff;border-left:3px solid var(--cyan);padding-left:22px;margin-bottom:18px}
+.shared{font:12px var(--m);color:var(--violet);display:block;margin-bottom:14px}
+.flow{display:grid;gap:0;counter-reset:f}.flow div{position:relative;margin-left:20px;padding:0 0 24px 34px;border-left:1px solid #2d6470}.flow div:last-child{border-color:transparent}.flow div::before{counter-increment:f;content:counter(f);position:absolute;left:-18px;width:36px;height:36px;border-radius:50%;background:var(--bg);border:1px solid var(--cyan);display:grid;place-items:center;font:14px var(--m)}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14.5px}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--dim)}th{font:12px var(--m);color:var(--cyan);text-transform:uppercase}td a,.sec p a,.lk{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
+details{border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0;background:var(--s1)}summary{cursor:pointer;font-weight:600}details[open] summary{color:var(--cyan);margin-bottom:8px}details p{font-size:15px}
+.quiz fieldset{border:0;padding:0;margin:0 0 26px}.quiz legend{font-weight:600;margin-bottom:10px}.quiz button{display:block;width:100%;text-align:left;margin:7px 0}.quiz .btn.right{border-color:var(--ok);color:var(--ok)}.quiz .btn.wrong{border-color:#ff7b86;color:#ff7b86}
+textarea{width:100%;min-height:110px}
+/* path, map */
+.road{display:flex;gap:0;overflow-x:auto;padding:14px 0 22px}.road div{flex:1;min-width:170px;position:relative;padding:34px 18px 0 0;border-top:2px solid #2d6470;margin-top:8px}.road div::before{content:"";position:absolute;top:-9px;left:0;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--cyan)}.road small{color:var(--cyan);display:block}
+.maplay{display:grid;grid-template-columns:1fr 340px;gap:16px;margin-top:24px}.mapbox{overflow:auto;border:1px solid var(--line);border-radius:10px;background:#070a0e;max-height:78svh}.mapbox svg{display:block;min-width:1200px;width:100%}
+.node{cursor:pointer}.node rect{fill:#0e141b;stroke:#31404d;transition:.2s}.node text{fill:#cdd9e3;font:13px var(--b)}.node.sel rect{stroke:var(--cyan);fill:#0b3541;stroke-width:2}.node.link rect{stroke:var(--violet)}.node.off{opacity:.55}.edge{fill:none;stroke:#2b3946;transition:.2s}.edge.hi{stroke:var(--cyan);stroke-width:2;stroke-dasharray:7 5;animation:dash 1s linear infinite}@keyframes dash{to{stroke-dashoffset:-24}}
+.letters{position:sticky;top:66px;background:var(--bg);padding:10px 0;z-index:5}
+.meter{height:6px;background:var(--s2);border-radius:9px;overflow:hidden;margin:8px 0}.meter i{display:block;height:100%;background:var(--cyan)}
+dialog{margin:8vh auto auto;width:min(720px,94vw);background:var(--s1);color:var(--text);border:1px solid var(--cyan);border-radius:10px;padding:16px}dialog::backdrop{background:#000b;backdrop-filter:blur(4px)}#q{width:100%;font-size:19px}#results{max-height:55vh;overflow:auto;margin:10px 0}#results a{display:flex;justify-content:space-between;gap:12px;padding:10px;border-bottom:1px solid var(--line)}#results a:hover,#results a:focus{background:var(--s2)}#results span{font:12px var(--m);color:var(--dim)}
+#foot{border-top:1px solid var(--line);padding:50px 20px;display:grid;gap:8px;text-align:center;font-size:14px;color:var(--dim)}#foot b{color:#fff;font-family:var(--h);letter-spacing:.08em}
+#top{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;background:var(--s2);border:1px solid var(--cyan);z-index:40}
+[hidden]{display:none!important}
+.js-rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}.js-rv.in{opacity:1;transform:none}
+.enter{animation:enter .5s cubic-bezier(.2,.8,.2,1)}@keyframes enter{from{opacity:0;transform:translateY(16px)}}
+/* creator */
+#creatorBar{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:70;display:flex;align-items:center;gap:6px;background:#000d;border:1px solid var(--line);border-radius:99px;padding:6px 10px;font:13px var(--m);white-space:nowrap}#creatorBar button{background:none;border:0;padding:6px 12px}
+body.creator{font-size:21px}.creator #nav,.creator #foot,.creator .toc,.creator #top,.creator .globeNote{display:none}.creator .doc{grid-template-columns:minmax(0,1120px)}.creator .doc .sec{display:none;border:0;min-height:60svh;padding-bottom:110px}.creator .doc .sec.cur{display:block;animation:enter .5s}.creator .dhead .wrap{padding-block:34px}.creator .dhead h1{font-size:clamp(40px,5vw,92px)}.creator .sec>h2{font-size:clamp(32px,4vw,58px)}.creator .analogy{font-size:clamp(26px,3vw,44px)}.creator table,.creator details p,.creator .card p{font-size:18px}.creator .hero{min-height:100svh}
+@media(max-width:1180px){#links,.tools #creatorBtn{font-size:13px}#menuBtn{display:inline-flex;margin-left:auto}#links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#070a0e;padding:18px 24px;border-bottom:1px solid var(--line)}#links.open{display:flex}}
+@media(max-width:900px){.hero,.story,.doc,.maplay{grid-template-columns:minmax(0,1fr)}#globe{height:56svh}.stats{grid-template-columns:1fr 1fr}.toc{display:none}.stage{height:330px;top:62px;background:var(--bg);z-index:3}.stack{width:170px}.layer{transform:translateZ(calc((var(--i) - 2.5)*26px))}.layer.on{transform:translateZ(calc((var(--i) - 2.5)*26px + 14px))}.step{min-height:46svh}.catlist a{grid-template-columns:44px 1fr auto}.catlist p{display:none}.brand small{display:none}body{font-size:16px}}
+@media(max-width:520px){#searchBtn kbd{display:none}.tools #creatorBtn{display:none}#nav{gap:8px;padding-inline:12px}.brand b{font-size:12.5px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js-rv{opacity:1;transform:none}}
+@media print{body{background:#fff;color:#000;font-size:12pt}body::before,#nav,#foot,.toc,#bar,#top,.noprint,#creatorBar{display:none!important}p,li,td,.sec ul,.sec ol,h1,h2,h3,.analogy{color:#000!important}.doc{display:block}.sec{display:block!important}details,.panel{background:#fff}.js-rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<div id="bar"></div>
+<header id="nav">
+  <a class="brand" href="#/"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iOCIgZmlsbD0iIzBiMTExNyIvPjxwYXRoIGQ9Ik0yMCA1bDEzIDcuNTAwdjE1TDIwIDM1IDcgMjcuNTAwdi0xNXoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNlZTZmZiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48cGF0aCBkPSJNMTUgMjdWMTNoN2E0LjUwMCA0LjUwMCAwIDAxMCA5aC03IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi40Ii8+PC9zdmc+Cg==" alt="" width="34" height="34"><span><b>ETHICAL PAREEK</b><small>CYBER SECURITY UNIVERSE</small></span></a>
+  <button id="menuBtn" class="ghost" aria-label="Menu" aria-expanded="false">Menu</button>
+  <nav id="links" aria-label="Main">
+    <a href="#/explore">Domains</a><a href="#/careers">Careers</a><a href="#/map">Knowledge map</a><a href="#/roadmap">Roadmap</a><a href="#/certs">Certifications</a><a href="#/glossary">Glossary</a><a href="#/dashboard">My progress</a>
+  </nav>
+  <div class="tools"><button id="searchBtn" class="ghost">Search <kbd>/</kbd></button><button id="creatorBtn" class="ghost" title="Creator mode (C)">Creator mode</button></div>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer id="foot"><b>ETHICAL PAREEK · CYBER SECURITY UNIVERSE</b><span>Explore. Understand. Practice Responsibly. Master.</span><span>Sirf apne ya written permission wale systems par practice karein. Certification details badalte rehte hain; official page par confirm karein.</span></footer>
+<dialog id="search" aria-label="Global search"><input id="q" type="search" placeholder="Domain, tool, certification, term…" autocomplete="off"><div id="results"></div><button class="ghost" id="closeSearch">Close (Esc)</button></dialog>
+<div id="creatorBar" hidden><button data-step="-1" aria-label="Previous section">←</button><span id="creatorPos"></span><button data-step="1" aria-label="Next section">→</button><button id="creatorExit">Exit</button></div>
+<button id="top" hidden aria-label="Back to top">↑</button>
+<noscript><p style="padding:40px">Is website ko chalane ke liye JavaScript on karein.</p></noscript>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" onerror="window.THREE_FAILED=true"></script>
+<script>/* ETHICAL PAREEK — CYBER SECURITY UNIVERSE :: content database
+   Add a domain: add ONE line under its category in CATALOGUE:
+   Name~Abbreviation~B|I|A~Simple Hinglish analogy~task;task;task~subtopic,subtopic~Practice project */
+const CATALOGUE = `
+#A
+Introduction to Cybersecurity~Cyber 101~B~Ghar me taale, chaabi aur nazar rakhte ho; digital duniya me wahi kaam cybersecurity karti hai~Assets pehchanna;Common threats samajhna;Basic controls lagana~Threat landscape,Security roles~Apne devices ki asset list aur unke risk likho
+Information Security~InfoSec~B~Office ki important files chahe almari me hon ya server par, dono ko bachana InfoSec hai~Information classify karna;Access rules banana;Leak ke raaste band karna~Data classification,Access control~Ek chhoti dukaan ke liye information handling rules banao
+Information Assurance~IA~I~Bank sirf paisa lock nahi karta, saboot bhi deta hai ki hisaab sahi aur available hai~Assurance requirements likhna;Controls ke evidence jodna;System ko authorise karne me madad~Non-repudiation,Assurance evidence~Kisi system ke 5 assurance claims aur unka evidence table banao
+CIA Triad~CIA~B~Exam paper: leak na ho, badle na, aur time par mile — yahi Confidentiality, Integrity, Availability~Har asset par CIA impact tay karna;Control ko pillar se map karna;Trade-offs samjhana~Confidentiality,Integrity,Availability~10 real incidents ko C, I ya A me classify karo
+Risk Management Fundamentals~RM~B~Road cross karne se pehle speed aur distance dekhna hi risk assessment hai~Risk identify karna;Likelihood aur impact rate karna;Treatment choose karna~Risk register,Risk treatment,Residual risk~Home network ka 10-line risk register banao
+Threat, Vulnerability and Risk~TVR~B~Chor threat hai, tooti khidki vulnerability, aur chori hone ka chance aur nuksaan risk~Threat sources list karna;Weaknesses dhoondhna;Dono jodkar risk statement likhna~Threat actors,CVE,CVSS~5 sahi risk statements likho: threat + weakness + impact
+Security Principles~Principles~B~Hostel ke rules jaise: har kisi ko sirf apne kamre ki chaabi~Least privilege check karna;Duties separate karna;Secure defaults tay karna~Least privilege,Separation of duties,Fail-safe defaults~Ek app ke design ko 6 principles par review karo
+Defense in Depth~DiD~B~Kile me khaai, deewar, gate aur sipahi — ek toote to agla roke~Layers map karna;Single point of failure dhoondhna;Compensating control lagana~Preventive controls,Detective controls,Recovery controls~Home lab ki layered defence diagram banao
+Zero Trust Security~ZT~I~Office ke andar aa jane se har kamra nahi khulta; har darwaze par ID check~Identity aur device verify karna;Micro-segmentation plan karna;Access ko continuously evaluate karna~Microsegmentation,Device posture,Policy engine~3 users aur 3 apps ke liye access policy matrix likho
+Security Architecture Fundamentals~SecArch~I~Building banne se pehle naksha: exit, lock aur camera kahan honge~Trust boundaries draw karna;Data flows samajhna;Control patterns choose karna~Trust boundaries,Reference architectures~Ek login system ka data-flow diagram banao
+Cybersecurity Ethics~Ethics~B~Doctor ke paas patient ki baatein hoti hain; skill ke saath zimmedari aati hai~Permission aur scope confirm karna;Private data ka minimum use;Findings responsibly report karna~Responsible disclosure,Codes of ethics~5 dilemma scenarios me apna decision aur reason likho
+Cybersecurity Legal Frameworks~Cyber Law~I~Traffic rules ki tarah digital duniya ke bhi kanoon hain, jaise India me IT Act 2000~Applicable laws pehchanna;Legal team ko technical facts dena;Reporting duties track karna~IT Act 2000,DPDP Act 2023,CERT-In directions~Apne desh ke cyber laws ki one-page summary banao
+Security Awareness~SA~B~Fire drill jaisa: pehle se pata ho ki shak hone par kya karna hai~Training sessions chalana;Phishing signs sikhana;Report karne ka raasta banana~Phishing awareness,Password habits~Family ya class ke liye 10-minute awareness talk banao
+Cyber Hygiene~Hygiene~B~Roz haath dhone jaisi aadat: update, backup, strong password, MFA~Updates lagana;Password manager aur MFA set karna;Backup restore test karna~Backups,Updates,Password managers~Apne accounts ka MFA aur backup audit karo
+Security Operations Fundamentals~SecOps~B~Control room jahan screens dekh kar gadbad pakdi aur sambhali jaati hai~Alerts dekhna;Tickets likhna;Escalate karna~Monitoring,Triage,Escalation~Windows Event Viewer se 5 login events samjhao
+#B
+Network Security~NetSec~B~Building ke guards, gates aur CCTV jaise digital network ke raaste protect karna~Firewall rules review karna;Network segments banana;Suspicious traffic investigate karna~Perimeter security,Segmentation,Secure remote access~VMs ka lab network banao aur do zones alag karo
+Network Administration~NetAdmin~B~Colony ka plumber: har ghar tak paani, yaani data, sahi pahunche~Devices configure karna;Connectivity troubleshoot karna;Config backup rakhna~IP addressing,Device management~Packet Tracer me chhota office network banao
+Network Architecture~NetArch~I~City planning: kaunsi sadak highway, kaunsi gali~Topology design karna;Capacity aur redundancy plan karna;Diagrams maintain karna~LAN,WAN,Redundancy~Do-branch company ka topology diagram banao
+TCP/IP Security~TCP/IP~I~Chitthi ke address aur delivery system ko samajhkar uski galtiyon se bachna~Protocol behaviour padhna;Weak services band karna;Anomalies pehchanna~IPv4,IPv6,TCP,UDP~Wireshark me TCP three-way handshake dikhao
+OSI Model and Security~OSI~B~Saat manzil ki building; har floor ka apna darwaza aur apna guard~Problem ko layer se map karna;Layer-wise controls chunna;Team ko common language dena~Layer 2 security,Layer 7 security~Har OSI layer ka ek threat aur ek control likho
+Routing and Switching Security~R&S~I~Chauraahe ke signboards koi badal de to gaadi galat jagah jaayegi~VLAN aur port security lagana;Routing authentication set karna;Management access restrict karna~VLAN security,BGP security,Port security~Lab switch par VLAN aur port security configure karo
+Firewall Engineering~FW~I~Gate par guard ki list: kaun andar, kaun bahar~Rule base design karna;Unused rules hatana;Change requests test karna~NGFW,Web application firewall,Rule review~pfSense lab me default-deny policy banao
+IDS and IPS~IDS/IPS~I~IDS alarm bajata hai, IPS darwaza bhi band kar deta hai~Signatures tune karna;False positives kam karna;Alerts investigate karna~Signature detection,Anomaly detection~Suricata se apne lab traffic par alert banao
+VPN Security~VPN~I~Public sadak ke neeche private surang~Tunnels configure karna;Strong cryptography aur MFA lagana;Access logs review karna~IPsec,WireGuard,Remote access~Apne lab me WireGuard tunnel set karo
+Wireless Security~Wireless~I~Hawa me baat ho rahi hai, deewar ke bahar bhi sunai deti hai~Radio coverage samajhna;Encryption aur authentication set karna;Unknown devices dhoondhna~Bluetooth security,Cellular,Wi-Fi~Ghar ke wireless devices aur unki settings ka audit karo
+Wi-Fi Security~WPA~B~Ghar ka Wi-Fi taala: purana taala aasaani se khulta hai~WPA3 ya WPA2 configure karna;Guest network alag karna;Router firmware update karna~WPA3,802.1X,Guest isolation~Apne router ki hardening checklist banakar apply karo
+DNS Security~DNS~I~Phonebook me galat number chhap jaye to call thag ko lagegi~DNS records protect karna;Malicious domains block karna;DNS logs analyse karna~DNSSEC,DNS filtering,Domain hygiene~Lab DNS resolver lagakar query logs padho
+DHCP Security~DHCP~I~Reception jo har mehmaan ko room number deta hai; nakli reception khatarnaak~Rogue server rokna;Snooping enable karna;Lease logs dekhna~DHCP snooping,Rogue server detection~Lab me DHCP lease process packet capture se samjhao
+Network Access Control~NAC~I~Society gate: pehle ID aur vehicle check, phir entry~Device authenticate karna;Posture check karna;Non-compliant device ko quarantine karna~802.1X,RADIUS~Access decision flowchart banao: employee, guest, IoT
+Network Monitoring~NMS~B~ICU monitor jo network ki dhadkan batata hai~Uptime aur bandwidth dekhna;Thresholds set karna;Outage investigate karna~SNMP,Flow data~Zabbix se lab VM monitor karo
+Network Traffic Analysis~NTA~I~Highway camera se pattern samajhna: achanak raat ko 100 truck kyun?~Baseline banana;Flow aur metadata analyse karna;Unusual connections trace karna~Flow analysis,Baselining~Ek din ke lab traffic ka baseline report likho
+Packet Analysis~PCAP~I~Har parcel kholkar label aur saamaan padhna~Captures filter karna;Protocol fields padhna;Session reconstruct karna~Wireshark filters,Protocol decoding~Sample PCAP me DNS aur HTTP sawaalon ke jawab do
+Network Segmentation~Segmentation~I~Jahaaz ke compartments: ek me paani bhare to poora na doobe~Zones define karna;Allowed flows likhna;Isolation test karna~VLANs,DMZ,Microsegmentation~3-zone lab banao aur blocked flows verify karo
+Secure Network Design~SND~A~Shuru se aisa naksha jisme ek chaabi se sab na khule~Requirements lena;Secure zones design karna;Design review karna~Management plane,High availability~50-user office ka secure design document likho
+SD-WAN Security~SD-WAN~A~Kai sadakon me se smart GPS raasta chunta hai; GPS bhi secure chahiye~Overlay policies set karna;Controller protect karna;Branch traffic inspect karna~SASE,Overlay encryption~Branch office SD-WAN threat model banao
+5G and Telecom Security~5G~A~Poore sheher ka phone exchange; yahan gadbad lakhon par asar~Core network functions harden karna;Signalling threats monitor karna;Slice isolation check karna~Network slicing,Signalling security~5G architecture diagram par trust boundaries mark karo
+Network Detection and Response~NDR~I~Sadak par smart camera jo ajeeb harkat dekhkar team ko bulaye~Traffic detections tune karna;Lateral movement investigate karna;Containment suggest karna~Behaviour analytics,Encrypted traffic metadata~Zeek logs se suspicious connection ki report banao
+#C
+Ethical Hacking~EH~B~Malik ke kehne par apne ghar ke taale check karna~Written permission lena;Weakness validate karna;Fix suggest karna~Scope,Rules of engagement~Intentionally vulnerable VM par finding report likho
+Penetration Testing~Pentest~I~Fire drill ki tarah planned, permitted attack taaki asli se pehle kami mile~Scope tay karna;Authorised testing karna;Evidence ke saath report dena~Black box,Grey box,White box~Lab machine ka full test-plan aur report banao
+Web Application Penetration Testing~Web PT~I~Website ke har form aur darwaze ko permission se jaanchna~Application map karna;Access control aur input handling test karna;Remediation retest karna~OWASP Top 10,Business logic testing~PortSwigger Academy labs solve karke notes likho
+Network Penetration Testing~NetPT~I~Society ke saare gate aur boundary ki permitted jaanch~Hosts aur services inventory karna;Misconfigurations validate karna;Risk prioritise karna~Service enumeration,Privilege review~Apne lab subnet ka service inventory aur findings report
+Mobile Application Penetration Testing~Mobile PT~A~Phone app ke andar ki tijori check karna~Local storage review karna;API traffic test karna;Platform controls verify karna~OWASP MASVS,Android testing,iOS testing~Deliberately vulnerable Android app ko MASVS se assess karo
+Wireless Security Assessment~WSA~I~Permission lekar check karna ki hawa wala darwaza kitna majboot hai~Access points inventory karna;Configuration review karna;Rogue AP check karna~Authentication review,Coverage review~Apne router ka assessment report banao
+API Security Testing~API PT~I~Restaurant ke waiter ko galat table ka order maang kar parakhna~Endpoints document karna;Object-level authorisation test karna;Rate limits verify karna~OWASP API Top 10,Schema testing~Practice API par authorisation test matrix banao
+Cloud Penetration Testing~Cloud PT~A~Kiraye ki building test karne se pehle malik ke rules bhi manne padte hain~Provider policy aur scope check karna;IAM paths review karna;Exposed resources validate karna~IAM review,Storage exposure~Apne free-tier account ka authorised config review karo
+Internal Infrastructure Testing~Internal PT~A~Agar koi andar aa gaya to wo kahan tak ja sakta hai?~Internal exposure map karna;Directory misconfigurations review karna;Segmentation test karna~Active Directory review,Segmentation testing~Apne AD lab ki weakness aur fix list banao
+External Infrastructure Testing~External PT~I~Building ke bahar se dikhne wale darwaze check karna~Public assets confirm karna;Exposed services assess karna;False positives hatana~Perimeter assessment,TLS review~Apne domain ya lab ka external asset sheet banao
+Red Team Operations~Red Team~A~Goal-based surprise drill jisme sirf kuch leaders ko pata hota hai~Objectives aur safety rules likhna;Realistic scenario chalana;Detection gaps debrief karna~Rules of engagement,Objective-based testing~Fictional company ke liye exercise plan likho
+Purple Team Operations~Purple Team~A~Batsman aur bowler saath baithkar weakness sudhaarte hain~Technique choose karna;Saath me detection test karna;Rule improve karke retest~ATT&CK mapping,Detection validation~Lab me ek benign test action ka detection banao
+Adversary Simulation~AdvSim~A~Kisi known gang ke tareeke ki controlled rehearsal~Threat profile padhna;Behaviours ATT&CK se map karna;Defence response measure karna~Adversary emulation plans,ATT&CK~Ek public threat report ko ATT&CK table me badlo
+Social Engineering Security Assessment~SE Assessment~I~Check karna ki phone par meethi baaton se koi process todta to nahi~Consent aur ethics plan karna;Verification process test karna;Training improve karna~Pretext risk review,Awareness metrics~Helpdesk identity verification checklist banao
+Physical Security Assessment~PhysSec~I~Server room ka darwaza khula ho to firewall kya karega~Entry controls review karna;Cameras aur logs check karna;Fixes recommend karna~Access badges,Environmental controls~Apne ghar ya permitted lab ka physical checklist audit
+Vulnerability Assessment~VA~B~Health check-up: bimari ki list aur priority~Authorised scan chalana;Results validate karna;Fix priority dena~CVSS,Authenticated scanning~Lab VM scan karke top 5 findings samjhao
+Security Configuration Assessment~SCA~I~Gadi ki settings manual ke hisaab se hain ya nahi~Baseline se compare karna;Deviation document karna;Hardening verify karna~CIS Benchmarks,Baselines~Linux VM ko CIS style checklist par assess karo
+Attack Surface Management~ASM~I~Yaad rakhna ki aapke ghar ke kitne darwaze aur khidkiyan hain~Assets discover karna;Owner assign karna;Exposure monitor karna~External ASM,Asset inventory~Apne online accounts aur domains ka inventory banao
+Bug Bounty Research~Bug Bounty~I~Company bulati hai: rules ke andar kami batao~Program scope padhna;Safe testing karna;Clear report likhna~Scope rules,Report writing~Practice lab bug ki professional report likho
+Security Research~SecResearch~A~Scientist ki tarah naya sawaal, experiment aur publication~Question frame karna;Lab me experiment karna;Responsibly publish karna~Coordinated disclosure,Reproducibility~Kisi public advisory ka root-cause writeup banao
+Exploit Development~ExploitDev~A~Taale ki design kami ko lab me samajhna taaki behtar taala bane~Crash root cause samajhna;Impact controlled lab me prove karna;Mitigation batana~Memory safety,Mitigations~Memory-safety bug classes aur unke defences ka chart banao
+Security Testing Automation~Test Automation~I~Har roz same check haath se nahi, script se~Repeatable checks likhna;Pipeline me jodna;Results de-duplicate karna~Scripting,CI checks~Python se apne lab ke security headers check karo
+Penetration Testing Reporting~PT Reporting~B~Doctor ka prescription: kya mila, kitna serious, ilaaj kya~Evidence organise karna;Risk rating dena;Fix aur retest likhna~Executive summary,Technical findings~Ek sample finding teen audience ke liye likho
+#D
+Blue Team Security~Blue Team~B~Cricket ki fielding side: har shot rokne ki tayari~Systems harden karna;Detections banana;Incidents handle karna~Hardening,Detection,Response~Lab VM ko harden karke logs forward karo
+Security Operations Center~SOC~B~Police control room jahan 24x7 calls aati hain~Alert queue dekhna;Cases document karna;Shift handover dena~Tier 1 triage,Escalation tiers~5 sample alerts ke tickets likho
+Security Monitoring~Monitoring~B~CCTV room: footage sirf record nahi, dekhi bhi jaati hai~Log sources jodna;Dashboards dekhna;Source silent ho to pakadna~Telemetry coverage,Dashboards~Wazuh lab me ek endpoint monitor karo
+Threat Detection~Detection~I~Smoke detector: aag dikhne se pehle dhuan pakdo~Suspicious behaviour define karna;Rule test karna;Noise kam karna~Signatures,Behaviour analytics~Failed-login burst detection likho
+Incident Detection~Incident Detection~B~Tay karna ki alarm sach me aag hai ya sirf agarbatti~Events validate karna;Incident criteria lagana;Severity set karna~Severity matrix,Event validation~Event vs incident ke 10 examples classify karo
+Incident Response~IR~I~Fire brigade: pehle phailna roko, phir safai, phir seekho~Scope pata karna;Contain aur recover karna;Lessons learned likhna~Containment,Recovery,Playbooks~Phishing incident playbook banao
+Threat Hunting~Hunting~A~Alarm ka wait nahi, jasoos ki tarah khud dhoondhna~Hypothesis banana;Telemetry query karna;Findings se detection banana~Hypothesis-driven hunts,ATT&CK~Ek hypothesis par lab logs me hunt report
+Digital Threat Intelligence~DTI~I~Internet par apne brand aur assets ke khilaf signals sunna~Digital exposure watch karna;Leaked-data claims verify karna;Teams ko warn karna~Exposure monitoring,Takedowns~Fictional brand ka monitoring plan banao
+SIEM Engineering~SIEM~I~Saare CCTV ek control room screen par jodna~Logs onboard karna;Fields parse aur normalise karna;Correlation rules banana~Parsing,Correlation,Retention~Splunk ya Elastic me do log sources parse karo
+Security Orchestration, Automation and Response~SOAR~A~Alarm bajte hi light, lock aur call apne aap, par approval ke saath~Playbooks automate karna;Tools integrate karna;Human approval steps rakhna~Playbook design,API integration~Alert enrichment script banao
+Endpoint Detection and Response~EDR~I~Har computer par ek personal guard jo har harkat note karta hai~Process trees investigate karna;Device isolate karna;Exclusions review karna~Process telemetry,Host isolation~Sysmon se process-creation events analyse karo
+Extended Detection and Response~XDR~A~Alag alag guards ki reports jodkar ek kahani banana~Cross-source alerts correlate karna;Incident timeline dekhna;Response coordinate karna~Identity signals,Email signals~Email, endpoint, identity ka ek attack story map banao
+Log Analysis~Logs~B~Diary padhkar pata karna ki kab kya hua~Formats samajhna;Filter aur correlate karna;Timeline banana~Windows events,Syslog~Linux auth log se login summary nikalo
+Security Alert Triage~Triage~B~Hospital emergency: pehle sabse serious mareez~Context jodna;True ya false positive tay karna;Priority aur escalation~Enrichment,Prioritisation~Triage checklist banakar 10 alerts par lagao
+Detection Engineering~DetEng~A~Naye tareeke ke chor ke liye naya sensor design karna~Behaviour research karna;Detection-as-code likhna;Test aur version karna~Sigma rules,Coverage mapping~3 Sigma rules aur unke test cases likho
+Security Analytics~SecAnalytics~I~Hazaaron entries me se pattern nikalna~Data queries likhna;Baselines banana;Outliers explain karna~Statistics,UEBA~Python se login time outliers nikalo
+Security Posture Management~Posture~I~Report card jo batata hai kaunse darwaze abhi kamzor hain~Assets aur controls measure karna;Gaps prioritise karna;Progress track karna~Exposure scoring,Drift~Lab ke liye posture scorecard banao
+Defensive Security Architecture~DefArch~A~Kile ka naksha jisme watchtower pehle se socha ho~Telemetry design karna;Control placement tay karna;Failure scenarios sochna~Control layering,Visibility design~Small company ka defence blueprint banao
+Security Control Validation~Control Validation~A~Fire alarm laga hai, par bajta bhi hai ya nahi — test karo~Safe tests plan karna;Expected vs actual compare karna;Gaps fix karwana~Breach and attack simulation,Control testing~EICAR test file se AV alert flow verify karo
+#E
+Application Security~AppSec~I~App banate waqt hi majboot taale lagana~Design review karna;Code aur app test karna;Developers ko fix me help~Design review,Testing,Developer enablement~Sample app ka security checklist review
+Web Application Security~WebSec~B~Online dukaan ka counter aur godown dono bachana~Sessions aur access control secure karna;Input safe handle karna;Headers configure karna~XSS,Injection,Access control~Vulnerable demo app me ek bug fix karo
+Secure Software Development~SSD~I~Mithai banate waqt hi safai, baad me nahi~Security requirements likhna;Safe libraries use karna;Peer review karna~Security requirements,Code review~To-do app me secure auth banao
+Secure Software Development Life Cycle~SSDLC~I~Ghar banane ke har stage par engineer ka inspection~Har phase me security gate rakhna;Metrics track karna;Risk sign-off lena~NIST SSDF,OWASP SAMM~Ek project ka phase-wise security plan
+DevSecOps~DevSecOps~I~Factory belt par hi quality scanner laga dena~Pipeline me scans jodna;Secrets protect karna;Fast feedback dena~CI/CD security,Policy as code~GitHub Actions me secret aur dependency scan lagao
+API Security~API~I~Do software ke beech waiter: har order par ID check~Authentication aur authorisation design karna;Schema validate karna;API inventory rakhna~Rate limiting,API gateways~Chhoti REST API me object-level authorisation lagao
+Source Code Security~Code Security~I~Recipe book me galti dhoondhna, khana banne se pehle~Code review karna;Secrets dhoondhna;Branch protection lagana~Secret scanning,Manual review~Apne repo ka secret aur review audit karo
+Static Application Security Testing~SAST~I~Bina chalaye code padhne wala spell-checker~Scanner configure karna;Findings triage karna;Custom rules likhna~Data-flow analysis,Rule tuning~Semgrep se ek project scan karo
+Dynamic Application Security Testing~DAST~I~Chalti gadi ka test drive~Test environment scan karna;Findings verify karna;Auth scanning set karna~Crawling,Authenticated scans~ZAP baseline scan apne lab app par chalao
+Software Composition Analysis~SCA-deps~I~Khane me use hue har ingredient ki expiry check~Dependencies inventory karna;Vulnerable packages update karna;Licenses dekhna~SBOM,Dependency updates~Project ka SBOM banakar review karo
+Interactive Application Security Testing~IAST~A~Engine ke andar sensor lagakar test drive~Agent instrument karna;Runtime findings confirm karna;Coverage badhana~Instrumentation,Runtime analysis~IAST, SAST, DAST comparison note likho
+Container Application Security~Container AppSec~I~Dabba band saamaan: andar kya rakha hai check karo~Minimal base image chunna;Image scan karna;Non-root chalana~Image hardening,Registry trust~Dockerfile harden karke Trivy se scan karo
+Authentication Security~AuthN~I~Tum kaun ho — iska pakka saboot~Login aur recovery secure karna;Password hashing lagana;MFA jodna~Password storage,Account recovery~Demo login me Argon2 aur lockout lagao
+Authorization Security~AuthZ~I~ID card sahi hai, par kis kamre me ja sakte ho?~Roles define karna;Server-side checks lagana;Negative tests likhna~RBAC,ABAC~3 roles wali app ke access tests likho
+Session Management Security~Sessions~I~Mela ka wristband: koi churaye ya hamesha chale to dikkat~Cookie flags set karna;Expiry aur logout sahi karna;Token rotate karna~Cookies,Token lifecycle~Demo app me secure cookie settings verify karo
+Input Validation~Validation~B~Darwaze par check ki parcel me wahi hai jo label par likha~Allow-list rules likhna;Server par validate karna;Output encode karna~Allow lists,Output encoding~Form validation aur tests likho
+Secure Coding~SecureCode~B~Likhte waqt hi aisi aadat ki chhed na bane~Parameterized queries use karna;Errors safely handle karna;Guidelines follow karna~Parameterized queries,Error handling~String-built query ko parameterized banao
+Threat Modeling~TM~I~Trip se pehle sochna: kya bigad sakta hai aur plan B kya~Data flow draw karna;Threats list karna;Mitigations assign karna~STRIDE,Abuse cases~Food-delivery app ka STRIDE model banao
+Application Security Architecture~AppSecArch~A~Mall ka naksha jisme cash room andar aur surakshit~Trust boundaries design karna;Shared security services chunna;Design approve karna~Identity patterns,Secrets design~Microservice app ka security design doc
+Mobile Application Security~MAS~I~Jeb wali app me rakha data kho jaane par bhi surakshit rahe~Secure storage use karna;TLS verify karna;Permissions kam rakhna~OWASP MASVS,Keystore and Keychain~Demo app me Keystore based storage lagao
+Software Supply Chain Security~SSCS~A~Doodh dairy se ghar tak kahin milavat na ho~Dependencies verify karna;Builds sign karna;Provenance record karna~SLSA,Artifact signing~Release artifact sign aur verify karo
+Product Security~ProdSec~A~Product banane se bechne ke baad tak uski suraksha ka zimma~Roadmap me security rakhna;Vulnerability intake chalana;Updates ship karna~Secure by design,Vulnerability handling~Fictional product ka security.txt aur disclosure policy
+Application Security Engineering~AppSec Eng~A~Developers ke liye aisi sadak banana jisme gaddhe hi na hon~Secure libraries banana;Tooling automate karna;Bug classes khatam karna~Paved roads,Security champions~Reusable validation middleware banao
+#F
+Cloud Security~CloudSec~B~Kiraye ka locker: building provider ki, andar ka saamaan aur chaabi aapki~Configurations review karna;Identities control karna;Logs monitor karna~Shared responsibility,Cloud logging~Free-tier account me MFA, budget alert aur logging on karo
+AWS Security~AWS~I~Amazon ke data-centre me apne kamre ke taale sahi lagana~IAM policies likhna;CloudTrail aur GuardDuty dekhna;S3 access lock karna~IAM,CloudTrail,GuardDuty~Least-privilege IAM policy likho aur test karo
+Microsoft Azure Security~Azure~I~Microsoft cloud me Entra ID reception aur guard dono hai~Entra roles set karna;Defender for Cloud recommendations dekhna;Network rules lagana~Entra ID,Defender for Cloud~Resource group par RBAC lab karo
+Google Cloud Security~GCP~I~Google cloud ke project-wise kamron ki access sambhalna~IAM bindings review karna;Audit logs dekhna;Org policies lagana~Cloud IAM,Security Command Center~Service account permissions kam karke dikhao
+Cloud Identity Security~Cloud IAM~I~Cloud me naya boundary wall identity hi hai~Roles kam karna;Long-lived keys hatana;Risky sign-ins dekhna~Roles,Workload identity~Permissions audit sheet banao
+Cloud Network Security~Cloud NetSec~I~Virtual colony ki virtual deewarein aur gate~VPC design karna;Security groups set karna;Private endpoints use karna~VPC,Security groups~Public aur private subnet wala lab banao
+Cloud Data Security~Cloud Data~I~Godown me rakhe saamaan par taala aur register~Encryption enable karna;Public access block karna;Data discover karna~Encryption at rest,KMS~Storage bucket ko encrypt aur private karo
+Cloud Workload Protection~CWPP~A~Cloud me chal rahe har kaamgar par guard~VMs aur containers monitor karna;Runtime threats pakadna;Vulnerabilities patch karana~Runtime protection,Image scanning~VM ke liye hardening aur monitoring baseline
+Cloud Security Posture Management~CSPM~I~Auditor jo roz check kare ki koi khidki khuli to nahi~Misconfigurations dhoondhna;Compliance map karna;Fix track karna~Benchmarks,Drift detection~Prowler se apne account ki report banao
+Cloud-Native Application Protection Platform~CNAPP~A~Posture, workload aur identity ki reports ek dashboard me~Code se cloud risk jodna;Attack paths prioritise karna;Owners ko route karna~CSPM,CWPP,CIEM~CNAPP ke components ka comparison map banao
+Serverless Security~Serverless~I~Zaroorat par aane wala rasoiya; use sirf zaroori saamaan ki chaabi do~Function permissions kam karna;Events validate karna;Secrets manage karna~Function IAM,Event validation~Ek Lambda ko least privilege do
+Container Security~Containers~I~Shipping container: seal, manifest aur andar ka maal verify~Images scan karna;Runtime privileges ghatana;Registry protect karna~Docker hardening,Runtime security~Privileged aur non-root container ka farq dikhao
+Kubernetes Security~K8s~A~Bade port ka manager jo hazaaron containers chalata hai; uske rules secure rakho~RBAC set karna;Network policies likhna;Admission controls lagana~RBAC,Network policies,Pod Security Standards~kind cluster me network policy lagao
+Infrastructure as Code Security~IaC~I~Ghar ke naksha-file me hi galti pakadna~Templates scan karna;Policy checks lagana;Drift dekhna~Terraform scanning,Policy as code~Checkov se Terraform file fix karo
+Multi-Cloud Security~Multi-Cloud~A~Teen alag societies me ek jaisa security rule chalana~Common baseline banana;Central visibility lana;Identity federate karna~Policy consistency,Central logging~AWS aur Azure controls ki mapping table
+Hybrid Cloud Security~Hybrid~A~Apna ghar aur kiraye ka office, beech ka raasta bhi surakshit~Connectivity secure karna;Identity sync protect karna;Dono taraf logs jodna~Site-to-site links,Identity sync~Hybrid architecture ka threat model
+Cloud Incident Response~Cloud IR~A~Cloud me aag lage to logs aur snapshots se jaanch~Keys revoke karna;Snapshots preserve karna;Audit trail analyse karna~Log preservation,Credential revocation~Leaked access key ka response playbook
+Cloud Governance~Cloud Gov~I~Society committee: kaun kya bana sakta hai uske niyam~Account structure banana;Guardrails lagana;Cost aur compliance track karna~Landing zones,Tagging~Tagging aur guardrail policy draft karo
+#G
+Digital Forensics~DF~B~Crime scene investigator, par saboot digital~Evidence collect karna;Integrity verify karna;Findings report karna~Acquisition,Analysis,Reporting~Practice disk image par case notes banao
+Computer Forensics~CompF~I~Computer se pata karna ki kisne kab kya kiya~Disk image lena;User artefacts analyse karna;Timeline banana~User artefacts,Disk imaging~Autopsy me sample image investigate karo
+Mobile Forensics~MobF~A~Phone ek diary hai; bina badle padhna hota hai~Legal authority confirm karna;Supported acquisition karna;App data interpret karna~Android artefacts,iOS backups~Apne test device ke backup artefacts samjho
+Network Forensics~NetF~I~Toll plaza records se gaadi ka raasta nikalna~Captures preserve karna;Sessions reconstruct karna;Exfil signs dekhna~PCAP evidence,Flow records~Sample PCAP ka incident narrative likho
+Memory Forensics~MemF~A~Band hone se pehle ki short-term yaaddasht padhna~Memory image lena;Processes aur connections dekhna;Injected code signs pehchanna~Volatility,Process analysis~Public memory sample par Volatility exercises
+Disk Forensics~DiskF~I~Hard disk ke purane panne bhi padhna~Write-blocked image banana;Deleted files recover karna;Hash verify karna~Imaging,File carving~USB image banao aur hash match karo
+File System Forensics~FSF~A~Library catalogue se pata karna ki kaunsi kitaab kab hili~Metadata parse karna;MFT ya inodes padhna;Timestamps samajhna~NTFS,ext4,APFS~Test volume me file operations ke traces dekho
+Browser Forensics~BrowserF~I~Browser ki history, cookies aur downloads se safar jaanna~History databases padhna;Downloads trace karna;Time convert karna~SQLite artefacts,Cache~Apne test profile ka artefact report
+Email Forensics~EmailF~I~Lifafe ke postmark se asli bhejne wale ka suraag~Headers analyse karna;SPF DKIM DMARC check karna;Attachments safely preserve karna~Header analysis,Mailbox evidence~Apni ek email ka header trace samjhao
+Windows Forensics~WinF~I~Windows ke registry aur event logs gawah hain~Registry analyse karna;Event logs correlate karna;Execution artefacts dekhna~Registry,Prefetch,EVTX~Lab VM me USB aur login artefacts dhoondho
+Linux Forensics~LinF~I~Linux ke logs aur permissions se kahani banana~Auth logs padhna;Persistence locations check karna;File timelines banana~journald,Shell history~Lab server ka login timeline banao
+Cloud Forensics~CloudF~A~Server aapke haath me nahi; saboot provider logs me hai~Audit logs export karna;Snapshots lena;Identity activity trace karna~Audit trails,Snapshots~CloudTrail sample se timeline
+Malware Forensics~MalF~A~Pata karna ki ghus aaya program kya kar gaya~Samples safely preserve karna;Host traces jodna;Impact scope karna~Persistence artefacts,IOC extraction~Public report ke indicators ko artefacts se map karo
+Evidence Preservation~Preservation~B~Saboot ko seal band karna taaki koi na badle~Volatile data priority dena;Hash lena;Safe storage rakhna~Order of volatility,Hashing~File ki hash verification SOP likho
+Chain of Custody~CoC~B~Parcel ka har haath badalne ka signature register~Handler record karna;Time aur purpose likhna;Gaps rokna~Custody forms,Integrity~Custody form template banao
+Timeline Analysis~Timeline~I~CCTV clips ko time ke kram me jodna~Time zones normalise karna;Sources merge karna;Key events nikalna~Super timeline,UTC normalisation~Teen log sources ka merged timeline
+Forensic Reporting~DFIR Report~B~Court ko samajh aaye aisi saaf kahani, bina andaaze ke~Method document karna;Facts aur opinion alag karna;Limitations batana~Expert reporting,Peer review~Sample case ki 3-page report
+eDiscovery~eDiscovery~I~Case ke liye lakhon documents me se zaroori nikalna~Legal hold lagana;Data collect karna;Review support karna~EDRM,Legal hold~EDRM stages ka flow chart
+Forensic Investigation~Investigation~I~Jasoos ki tarah sawaal, saboot aur natija~Case questions likhna;Hypotheses test karna;Conclusion corroborate karna~Case management,Corroboration~Fictional insider case ka investigation plan
+#H
+Malware Analysis~MA~I~Lab me virus ki post-mortem taaki ilaaj bane~Isolated lab banana;Behaviour observe karna;Indicators nikalna~Static analysis,Dynamic analysis~Isolated VM aur safety checklist set karo
+Static Malware Analysis~Static MA~I~Dabba bina khole label aur X-ray dekhna~Hashes aur strings dekhna;Imports inspect karna;Packing signs pehchanna~PE headers,Strings~Benign program ka PE analysis karo
+Dynamic Malware Analysis~Dynamic MA~A~Kaanch ke band kamre me chalakar harkat dekhna~Snapshot aur isolation rakhna;Process aur network observe karna;Report banana~Sandboxing,Behaviour logging~Benign installer ka behaviour Procmon se record karo
+Behavioral Analysis~Behaviour~I~Naam nahi, harkat se pehchanna~Actions chronology banana;ATT&CK se map karna;Detection ideas dena~ATT&CK mapping,Sandbox reports~Public sandbox report ko ATT&CK me map karo
+Malware Triage~Triage-MA~B~Emergency me jaldi tay karna ki kitna khatarnaak~Hash reputation check karna;Quick indicators nikalna;Escalate karna~Hash lookup,File typing~Triage form banao aur harmless files par chalao
+Reverse Engineering~RE~A~Bani hui machine kholkar samajhna ki kaam kaise karti hai~Disassembly padhna;Functions rename aur map karna;Logic document karna~Disassembly,Decompilation~Apna C program compile karke Ghidra me dekho
+Software Binary Analysis~BinA~A~Compiled program ke andar ki ginti aur nirdesh padhna~Formats parse karna;Control flow dekhna;Libraries pehchanna~Control-flow graphs,Symbols~Stripped aur unstripped binary compare karo
+File Format Analysis~Formats~I~Har file ka apna dhaancha, jaise form ke khaane~Magic bytes check karna;Structure parse karna;Anomaly pakadna~PE,ELF,PDF~PNG parser Python me likho
+Assembly Language Fundamentals~ASM-lang~I~CPU ki matrubhasha: chhote chhote seedhe hukum~Registers samajhna;Stack trace karna;Instructions padhna~x86-64,ARM~Simple C loops ka assembly output samjhao
+Debugging and Program Analysis~Debugging~I~Slow motion me program chalakar har kadam dekhna~Breakpoints lagana;Memory inspect karna;Root cause nikalna~Breakpoints,Tracing~GDB se apne buggy program ka bug dhoondho
+Android APK Analysis~APK~I~Android app ka packet kholkar saamaan ki list~Manifest review karna;Permissions check karna;Hardcoded secrets dhoondhna~Manifest,Smali and Java~Practice APK ko jadx me review karo
+Windows Executable Analysis~PE Analysis~A~Windows .exe ke andar ke naksha ko padhna~PE sections dekhna;API imports samajhna;Signature verify karna~PE format,Windows API~Signed system binary ke imports explain karo
+Linux Binary Analysis~ELF~A~Linux program ke ELF dibbe ko samajhna~Headers padhna;Syscalls trace karna;Hardening flags check karna~ELF,Syscalls~strace aur readelf se utility analyse karo
+Firmware Analysis~FW Analysis~A~Router ke andar chhupa chhota operating system nikalna~Image extract karna;Components inventory karna;Weak defaults dhoondhna~Filesystem extraction,Component versions~Open-source firmware image ka inventory
+Memory-Based Malware Analysis~Fileless~A~Jo disk par nishaan nahi chhodta, use RAM me pakadna~Memory artefacts examine karna;Suspicious regions pehchanna;Detections likhna~Fileless techniques,Memory scanning~Public sample dump se findings likho
+Threat Artifact Analysis~Artefacts~I~Mauke se mili cheezon se gunehgaar ka tareeka samajhna~IOCs extract karna;Context jodna;Safely share karna~IOCs,YARA~Harmless strings ke liye YARA rule likho
+Software Protection Analysis~Protection~A~Tamper-proof seal kitni majboot hai, yeh parakhna~Integrity checks samajhna;Obfuscation recognise karna;Defence design review~Integrity checks,Obfuscation~Apni app ke tamper checks document karo
+Vulnerability Research~VR~A~Pul me daraar dhoondhna isse pehle ki gire~Target understand karna;Lab me fuzz aur review karna;Vendor ko report karna~Fuzzing,Root cause analysis~Apne chhote parser ko fuzz karke fix karo
+#I
+Identity and Access Management~IAM~B~Office ID card system: kaun hai aur kahan ja sakta hai~Accounts provision karna;Access reviews karna;Leavers disable karna~Joiner mover leaver,SSO~Fictional company ka access matrix
+Identity Governance and Administration~IGA~I~HR register aur chaabi register ka milan~Access certify karna;Role models banana;Audit evidence dena~Access reviews,Role mining~Quarterly access review sheet banao
+Privileged Access Management~PAM~I~Master key tijori me, maangne par thodi der ke liye~Admin credentials vault karna;Just-in-time access dena;Sessions record karna~Vaulting,Just-in-time~Lab me alag admin account aur approval flow
+Access Control~AC~B~Cinema ticket tay karta hai kaunsi seat~Models choose karna;Policies likhna;Exceptions review karna~RBAC,ABAC,MAC~Library system ka permission model
+Multi-Factor Authentication~MFA~B~ATM card aur PIN dono chahiye~Methods rollout karna;Recovery secure karna;Phishing-resistant options lana~TOTP,FIDO2 keys~Apne accounts me MFA methods compare karo
+Single Sign-On~SSO~I~Ek entry pass se mele ke saare jhoole~Apps integrate karna;Attributes map karna;Session policies set karna~Identity provider,Service provider~Keycloak se do apps me SSO
+Federation and SAML~SAML~I~Ek college ka ID doosre college library me maanya~Trust metadata set karna;Assertions troubleshoot karna;Certificates rotate karna~Assertions,Metadata~Test IdP ka SAML flow diagram aur trace
+OAuth 2.0~OAuth~I~Valet key: gaadi chalegi par dikki nahi khulegi~Flows choose karna;Scopes kam rakhna;Redirect URIs strict karna~Authorization code with PKCE,Scopes~Keycloak me PKCE flow samjhao
+OpenID Connect~OIDC~I~OAuth ke upar pehchaan patra~ID token validate karna;Claims map karna;Clients configure karna~ID tokens,Claims~Demo app me OIDC login jodo
+Directory Services Security~Directory~I~Company ki master phonebook aur uski suraksha~Directory harden karna;LDAP secure karna;Changes audit karna~LDAP,Directory hardening~OpenLDAP lab me TLS enable karo
+Active Directory Security~AD~I~Windows company ka head office: yeh gira to sab gira~Tiered admin lagana;Group policies harden karna;Risky permissions saaf karna~Kerberos,Group Policy,Tiering~Windows Server lab me domain hardening
+Authentication Engineering~AuthN Eng~A~Pehchaan ka system banana jo aasaan bhi ho aur majboot bhi~Auth services design karna;Tokens manage karna;Abuse monitor karna~Token design,Recovery flows~Auth service ka design document
+Authorization Engineering~AuthZ Eng~A~Har darwaze ke niyam ek central dimaag se~Policy engine banana;Permissions model karna;Decisions test karna~Policy engines,Relationship-based access~OPA me 3 policies aur tests likho
+Passwordless Authentication~Passkeys~I~Chaabi yaad rakhne ke bajay phone ya key hi pehchaan~Passkeys deploy karna;Enrolment secure karna;Fallback design karna~WebAuthn,Passkeys~WebAuthn demo chalakar flow samjhao
+Identity Threat Detection and Response~ITDR~A~Kisi ka ID card ajeeb jagah use ho to turant pakadna~Sign-in anomalies dekhna;Compromised sessions revoke karna;Identity paths fix karna~Impossible travel,Token abuse detection~Sign-in log sample par detection rules
+Non-Human Identity Security~NHI~A~Robot aur scripts ke bhi ID cards hote hain~Service accounts inventory karna;Secrets rotate karna;Owners assign karna~Service accounts,Secrets rotation~Repo aur lab ke machine credentials ka inventory
+#J
+Cryptography~Crypto~B~Secret code me chitthi jise sirf sahi insaan padhe~Algorithms samajhna;Right primitive chunna;Galat usage pakadna~Encryption,Hashing,Signatures~Caesar cipher banao aur samjhao kyun weak hai
+Applied Cryptography~AppliedCrypto~A~Theory ke taale ko asli darwaze par sahi fit karna~Vetted libraries use karna;Protocols review karna;Key use design karna~AEAD,Protocol design~Library se AES-GCM file encryptor banao
+Symmetric Encryption~AES~B~Ek hi chaabi se band aur khol~Modes choose karna;Nonces sahi use karna;Keys protect karna~AES,ChaCha20~ECB aur GCM ka farq demonstrate karo
+Asymmetric Encryption~PKC~I~Letterbox: daal koi bhi sake, khole sirf malik~Key pairs manage karna;Key exchange samajhna;Sizes aur algorithms review~RSA,Elliptic curves~OpenSSL se key pair aur encryption demo
+Hash Functions~Hash~B~Fingerprint: thoda sa badlav, bilkul naya print~Integrity verify karna;Password hashing sahi karna;Weak hashes hatana~SHA-2,SHA-3,Password hashing~File integrity checker banao
+Digital Signatures~DSig~I~Mohar aur sign jo nakal nahi ho sakti~Sign aur verify karna;Keys protect karna;Validation errors samajhna~ECDSA,Ed25519~Document sign aur tamper test karo
+Public Key Infrastructure~PKI~I~Passport office jo pehchaan certify karta hai~CA hierarchy chalana;Certificates issue karna;Revocation manage karna~Certificate authorities,Revocation~Apna lab CA banao
+Certificate Management~CLM~I~Licence ki expiry yaad rakhna, warna gaadi band~Certificates inventory karna;Renewal automate karna;Expiry alert lagana~ACME,Expiry monitoring~Certificate expiry checker script
+TLS and Transport Security~TLS~I~Sealed courier jise raaste me koi na padh sake~TLS configure karna;Old versions band karna;Chains verify karna~TLS 1.3,HSTS~Lab web server par TLS 1.3 set karo
+Key Management~KMS~A~Chaabiyon ka tijori register: banana, badalna, nasht karna~Key lifecycle define karna;HSM ya KMS use karna;Access audit karna~Rotation,HSM~Key lifecycle policy likho
+Database Security~DBSec~I~Record room ka taala aur register~Roles limit karna;Encryption aur backup lagana;Audit logs on karna~Database roles,Backups~PostgreSQL me least-privilege roles banao
+Data Loss Prevention~DLP~I~Gate par bag check taaki confidential file bahar na jaye~Sensitive data rules likhna;Alerts review karna;False positives tune karna~Endpoint DLP,Network DLP~Fake data patterns ke detection rules likho
+Data Classification~Classification~B~Files par Public, Internal, Confidential ke sticker~Levels define karna;Owners tay karna;Handling rules likhna~Labels,Data owners~4-level classification policy banao
+Data Encryption~Encryption~B~Saamaan ko tijori me, raaste me bhi aur godown me bhi~At rest encrypt karna;In transit protect karna;Keys alag rakhna~At rest,In transit,In use~Encrypted volume banakar recovery test karo
+Database Activity Monitoring~DAM~I~Record room ka CCTV: kisne kaunsi file kholi~Queries audit karna;Unusual access alert karna;Reports dena~Audit trails,Privileged monitoring~DB audit logs se report banao
+Privacy Engineering~Privacy Eng~A~Ghar me parde design se hi lagana~Data minimise karna;Privacy by design review;Deletion flows banana~Minimisation,Pseudonymisation~Signup form ka data-minimisation redesign
+Data Governance~DataGov~I~Library ke niyam: kaunsa data kiska, kitne din~Ownership define karna;Retention set karna;Quality aur access policy~Data lineage,Retention~Retention schedule banao
+Post-Quantum Cryptography~PQC~A~Aane wali super machine ke liye abhi se naye taale~Crypto inventory banana;NIST standards samajhna;Migration plan karna~ML-KEM,ML-DSA,SLH-DSA~Apne project ka crypto inventory aur migration note
+#K
+IoT Security~IoT~I~Smart bulb bhi ek chhota computer hai; uska bhi darwaza band karo~Default passwords hatana;Updates secure karna;Device traffic monitor karna~Device identity,Secure updates~IoT devices ko alag VLAN me rakho
+Industrial Cybersecurity~IndSec~I~Factory ki machines ko digital gadbad se bachana~Industrial assets samajhna;Safety ke saath risk assess karna;Segmentation plan karna~IEC 62443,Safety interplay~Fictional factory ka zone diagram
+Operational Technology Security~OT~A~Jahan computer valve aur motor chalata hai; yahan safety pehle~Passive asset discovery karna;Remote access control karna;Engineers ke saath change karna~Purdue model,Passive monitoring~Purdue levels par asset map banao
+Industrial Control Systems Security~ICS~A~Plant ka nervous system~Control networks segment karna;Protocol traffic monitor karna;Recovery plan banana~DCS,Industrial protocols~Simulator ke Modbus traffic ko analyse karo
+SCADA Security~SCADA~A~Door baithe paani ya bijli plant ki nigrani wala control room~HMI harden karna;Communications protect karna;Operator access manage karna~HMI,Telemetry links~SCADA simulator ka architecture review
+PLC Security~PLC~A~Machine ka chhota dimaag jo switch dabata hai~Logic changes control karna;Backups rakhna;Network access restrict karna~Ladder logic,Program integrity~OpenPLC lab me change-control process
+Embedded Systems Security~Embedded~A~Microwave ke andar ka computer bhi surakshit chahiye~Secure design karna;Debug ports protect karna;Memory-safe practices~Microcontrollers,RTOS~Apne dev board par secure config
+Firmware Security~Firmware~A~Hardware ka pehla software; yahan gadbad sabse gehri~Updates sign karna;Rollback protect karna;Components track karna~Signed updates,Anti-rollback~Signed update flow design karo
+Hardware Security~HWSec~A~Tijori ka lohe wala hissa bhi majboot ho~Roots of trust samajhna;Debug interfaces lock karna;Tamper resistance review~TPM,HSM,Side channels~TPM ke use cases ka note aur lab check
+Smart Home Security~Smart Home~B~Ghar ke smart taale aur camera ko sahi se set karna~Accounts secure karna;Devices update karna;Guest aur IoT network alag karna~Cameras,Voice assistants~Ghar ka smart-device audit
+Industrial Network Security~IndNet~A~Factory ki sadkon par checkpost~Zones aur conduits banana;Industrial firewall rules;Anomalies dekhna~Zones and conduits,Data diodes~Zone-conduit rule table banao
+Building Automation Security~BAS~I~Lift, AC aur access doors ka control room~BMS access secure karna;Vendor remote access control;Network alag rakhna~BACnet,Building management~Office BAS ka risk register
+Medical Device Security~MedDevice~A~Hospital machine me bug marij par asar daal sakta hai~Device inventory karna;Patching vendor ke saath plan karna;Network isolate karna~Premarket security,SBOM~Infusion pump jaise fictional device ka threat model
+Automotive Cybersecurity~Auto Cyber~A~Car industry ka process: design se scrap tak suraksha~TARA karna;Supplier requirements likhna;Vulnerabilities manage karna~ISO/SAE 21434,UNECE R155~Connected feature ka TARA draft
+Vehicle Security~Vehicle~A~Gaadi ke andar computers ki aapas ki baat surakshit rakhna~ECU communications samajhna;Gateway filtering design karna;OTA updates verify karna~CAN bus,OTA updates~Virtual CAN interface par traffic samjho
+Critical Infrastructure Security~CIP~A~Bijli, paani, transport: desh ki nas~Essential services map karna;Resilience plan karna;Sector bodies se coordinate karna~Sector risk,National CERTs~Power distribution ka dependency map
+Robotics Security~RoboSec~A~Robot galat hukum maane to physical nuksaan~Command channels authenticate karna;Safety limits rakhna;Software update secure karna~ROS 2 security,Safety interlocks~ROS 2 simulator me secure communication padho
+Smart City Security~Smart City~A~Traffic light se meter tak jude sheher ki suraksha~Vendors aur data map karna;Shared platforms protect karna;Incident coordination banana~Smart meters,Public sensors~Smart parking system ka threat model
+#L
+Android Security~Android~I~Har app apne alag kamre (sandbox) me rehti hai~Platform protections samajhna;Device policies set karna;Risky permissions review karna~App sandbox,SELinux,Verified Boot~Test phone ka security settings audit
+iOS Security~iOS~I~Apple ka band bagicha, par maali ki zimmedari phir bhi~Data protection samajhna;Device management set karna;Updates enforce karna~Secure Enclave,App sandbox~Apple Platform Security guide ka summary
+Mobile Device Management~MDM~I~Company phones ka remote warden~Enrol karna;Policies push karna;Lost device wipe karna~BYOD,Compliance policies~BYOD policy aur baseline likho
+Endpoint Security~EndSec~B~Har laptop ek darwaza hai; sab par taala~Protection tools deploy karna;Health monitor karna;Infections handle karna~Antimalware,Host firewall~Apne laptop ka protection audit
+Endpoint Hardening~Hardening~I~Ghar ke faltu darwaze eenton se band~Unneeded services hatana;Baselines apply karna;Compliance verify karna~Attack surface reduction,CIS Benchmarks~Fresh VM ka before-after hardening report
+Windows Security~WinSec~I~Windows ke built-in guards ko sahi se on karna~Group Policy lagana;Defender configure karna;Event logs dekhna~Defender,BitLocker,UAC~Windows VM me audit policy aur Sysmon
+Linux Security~LinuxSec~I~Har file ka malik aur permission, saaf register~Permissions fix karna;SSH harden karna;Logs aur updates sambhalna~SSH hardening,SELinux and AppArmor~Linux server me key-only SSH
+macOS Security~macOS~I~Mac ke Gatekeeper aur FileVault ko samajhna~Built-in protections verify karna;MDM baseline lagana;Logs review karna~Gatekeeper,FileVault,SIP~Mac security checklist banao
+Device Control~DevControl~B~Anjaan USB stick andar na aaye~USB rules set karna;Exceptions approve karna;Events monitor karna~USB control,Peripheral policy~USB usage policy aur lab enforcement
+Endpoint Detection~Endpoint Det~I~Computer ke andar ki ajeeb harkat pehchanna~Telemetry collect karna;Rules likhna;Alerts validate karna~Sysmon,auditd~Sysmon config se ek detection banao
+Endpoint Incident Response~Endpoint IR~I~Beemar computer ko alag karke ilaaj~Host isolate karna;Evidence lena;Rebuild aur verify karna~Isolation,Live response~Infected-laptop playbook (simulation)
+Disk Encryption~FDE~B~Laptop chori ho to bhi data band tijori me~Encryption enable karna;Recovery keys escrow karna;Status audit karna~BitLocker,LUKS,FileVault~VM me LUKS aur recovery test
+Secure Boot~SecureBoot~A~Computer start hote waqt har kadam ka ID check~Boot chain samajhna;Keys manage karna;Failures troubleshoot karna~UEFI,Chain of trust~Boot chain diagram aur apne PC ka status check
+Patch Management~Patching~B~Chhat me ched dikhte hi marammat~Inventory rakhna;Patches test aur deploy karna;Compliance report dena~Patch cycles,Emergency patching~Monthly patch calendar aur SOP
+#M
+Governance, Risk and Compliance~GRC~B~Company ke niyam, khatron ka hisaab aur kanoon ka paalan~Policies banana;Risks track karna;Evidence collect karna~Governance,Risk,Compliance~Mini GRC register banao
+Information Security Management~ISMS~I~Security ko one-time nahi, chalte system ki tarah chalana~Scope tay karna;Objectives measure karna;Management review karna~ISMS,Continual improvement~Chhoti company ka ISMS scope statement
+Security Auditing~Audit~I~Independent examiner jo daavon ka saboot maangta hai~Audit plan banana;Evidence sample karna;Findings report karna~Internal audit,Evidence sampling~Password policy ka audit workpaper
+IT Risk Management~ITRM~I~IT system band hua to dhandhe par asar naapna~IT assets map karna;Risk assess karna;Treatment follow karna~Risk assessment,Key risk indicators~5 IT services ka risk assessment
+Cyber Risk Management~CRM~I~Digital khatron ko business ki bhasha me batana~Scenarios banana;Impact estimate karna;Leadership ko report karna~Risk scenarios,Quantification~Ransomware scenario ka one-page brief
+ISO 27001~ISO/IEC 27001~I~ISMS ka international exam syllabus jiska certificate milta hai~Requirements map karna;Statement of Applicability banana;Audit ki tayari~Clauses 4-10,Annex A~Sample Statement of Applicability
+ISO 27002~ISO/IEC 27002~I~27001 ke controls ko lagane ki guide book~Controls interpret karna;Implementation guidance dena;Ownership assign karna~Organisational controls,Technological controls~10 controls ka implementation plan
+NIST Cybersecurity Framework~NIST CSF~B~Security ka health map: Govern se Recover tak~Current profile banana;Target set karna;Gap plan karna~Govern,Identify,Protect,Detect,Respond,Recover~CSF 2.0 gap assessment sheet
+NIST Risk Management Framework~RMF~A~System chalane ki permission tak ka step-by-step process~System categorise karna;Controls select aur assess karna;Authorisation support~SP 800-37,SP 800-53~RMF seven steps ka worked example
+SOC 2~SOC 2~I~Service company ka bharosa report jo CPA firm deti hai~Trust criteria map karna;Evidence jodna;Auditor ke saath kaam~Type 1,Type 2,Trust Services Criteria~SaaS company ka evidence list
+PCI DSS~PCI DSS~I~Card data chhoone walon ke liye sakht niyam~Card data scope karna;Requirements lagana;Evidence maintain karna~Scoping,Cardholder data environment~Online shop ka card-data flow diagram
+GDPR~GDPR~I~EU ke logon ke personal data par unke adhikaar~Lawful basis record karna;Data requests handle karna;Breach duties follow karna~Data subject rights,DPIA~Fictional app ka data mapping record
+Privacy Compliance~Privacy~I~Logon ki jaankari kanoon ke hisaab se sambhalna~Notices likhna;Consent manage karna;Impact assessment karna~DPDP Act,Consent~Privacy notice aur data inventory draft
+Vendor Risk Management~VRM~I~Naye supplier ko rakhne se pehle background check~Questionnaires bhejna;Evidence review karna;Contract clauses jodna~Due diligence,Contract security~Vendor assessment questionnaire banao
+Third-Party Risk Management~TPRM~I~Partners ke poore network ka lagataar hisaab~Third parties tier karna;Continuous monitoring;Exit planning~Fourth-party risk,Tiering~Vendor tiering model banao
+Business Continuity~BCP~B~Bijli jaye to bhi dukaan chalti rahe~Impact analysis karna;Continuity plan likhna;Exercises chalana~BIA,Crisis communication~Coaching centre ka continuity plan
+Disaster Recovery~DR~I~Server dooba to backup se dobara khada karna~RTO aur RPO tay karna;Restore test karna;Runbooks likhna~RTO,RPO,Backups~VM restore drill aur time record
+Security Policy Management~Policy~B~School rulebook jo likhi, samjhai aur update hoti hai~Policies draft karna;Approval aur communication;Review cycle chalana~Standards,Procedures~Acceptable use policy likho
+Regulatory Compliance~RegComp~I~Har sector ke regulator ke niyam nibhana~Obligations register karna;Controls map karna;Reporting karna~CERT-In,RBI and SEBI frameworks~Obligation-control mapping sheet
+Cybersecurity Consulting~Consulting~A~Doctor-on-call jo organisation ko jaanch kar salah de~Client needs samajhna;Assessment karna;Roadmap present karna~Advisory,Maturity assessment~Fictional client proposal aur roadmap
+#N
+AI Security~AI Sec~I~Smart assistant ko bhi guard chahiye: data, model aur actions~AI assets inventory karna;Threat model banana;Guardrails test karna~NIST AI RMF,MITRE ATLAS~AI chatbot ka asset aur threat list
+Machine Learning Security~MLSec~A~Student ko galat kitaab padhai to jawab bhi galat~Training data integrity check karna;Robustness evaluate karna;Pipeline protect karna~Data poisoning defence,Robustness~Dataset provenance checklist
+LLM Security~LLMSec~I~Bahut padha likha intern jo kisi ki bhi baat maan sakta hai~Trust boundaries design karna;Output validate karna;Tool permissions kam karna~OWASP Top 10 for LLM,RAG security~Apni LLM app me output validation lagao
+Generative AI Security~GenAI Sec~I~Content banane wali machine se data leak aur nakli content rokna~Usage policy banana;Sensitive data filter karna;Output review process~Deepfake awareness,Data leakage~Team ke liye GenAI usage policy
+AI Red Teaming~AI RT~A~Permission se AI ko mushkil sawaalon se parakhna~Scope aur harm categories likhna;Controlled tests karna;Failures report karna~Safety evaluation,Test harness~Local model par evaluation checklist
+AI Threat Modeling~AI TM~I~AI system banane se pehle sochna: kahan se dhokha ho sakta hai~Data aur tool flows draw karna;Abuse cases likhna;Mitigations assign karna~Agent threat modelling,ATLAS mapping~Email-assistant agent ka threat model
+Model Security~Model Sec~A~Model company ka secret formula hai~Model access control karna;Artefacts sign karna;Extraction signs monitor karna~Model theft defence,Safe serialisation~Model file formats ke risk compare karo
+Prompt Injection Defense~PI Defense~I~Chitthi me likha hukum padhkar naukar tijori na khol de~Untrusted content alag rakhna;Actions par approval lagana;Tests likhna~Indirect injection,Least-privilege tools~Agent demo me confirmation step jodo
+AI Data Privacy~AI Privacy~I~AI ko utna hi bataao jitna zaroori~Training data minimise karna;Retention control karna;Privacy tests karna~Differential privacy,Redaction~PII redaction pipeline demo
+Model Supply Chain Security~Model SCS~A~Bahar se laye model ka source aur seal check~Models verify karna;Dependencies scan karna;Provenance record karna~ML-BOM,Artefact signing~Downloaded model ka intake checklist
+Blockchain Security~Chain Sec~A~Sabke paas same ledger; niyam aur chaabi surakshit hon~Protocol assumptions review karna;Node setup harden karna;Key custody check karna~Consensus,Wallet security~Test network node ka security note
+Smart Contract Security~SC Audit~A~Vending machine ka code ek baar laga to badalna mushkil~Code review karna;Invariants test karna;Audit report likhna~Reentrancy defence,Formal checks~Testnet contract par Slither chalao
+Web3 Security~Web3~A~Wallet, website aur contract: teeno kadi majboot~dApp architecture review;Signing flows check karna;Phishing risks samjhana~dApp security,Wallet UX~Wallet signing flow ka risk diagram
+Cryptocurrency Infrastructure Security~Crypto Infra~A~Digital paise ke bank vault jaisi vyavastha~Key custody design karna;Withdrawal controls lagana;Transactions monitor karna~Cold storage,Multisignature~Custody policy draft karo
+Quantum Computing Security~Quantum Sec~A~Nayi tarah ke computer se aane wale asar ki tayari~Quantum risk samajhna;Long-life data identify karna;Roadmap banana~Harvest-now-decrypt-later,QKD~Quantum readiness brief likho
+Cloud-Native Security~Cloud Native~A~Chhoti chhoti services ke sheher me har ek ka ID aur niyam~Pipeline se runtime tak secure karna;Service identity lagana;Policies automate karna~Service mesh,4C model~Microservices me mTLS ka design
+Autonomous Systems Security~Autonomy~A~Khud faisla lene wali machine par bhi brake chahiye~Sensor input trust assess karna;Safe fallback design;Decisions log karna~Sensor spoofing defence,Fail-safe~Delivery robot ka safety-security analysis
+#O
+Threat Intelligence~TI~I~Dushman ke tareeke pehle se jaan lena~Requirements lena;Sources evaluate karna;Actionable report dena~Intelligence cycle,Diamond model~Public report ka 1-page intel brief
+Cyber Threat Intelligence~CTI~I~Cyber attackers ke behaviour ki khufiya report~Indicators aur TTPs track karna;Confidence rate karna;Defenders ko feed dena~STIX and TAXII,ATT&CK~MISP me sample event banao
+Threat Research~Research-TI~A~Nayi bimari par lab research~Campaigns study karna;Technical findings publish karna;Detections suggest karna~Campaign analysis,Attribution caution~Public campaign data ka timeline analysis
+Cybercrime Investigation~Cyber Crime~I~Online apradh ke saboot kanooni tareeke se jodna~Complaint facts record karna;Evidence preserve karna;Agencies ke saath kaam~Legal process,Financial trails~Fictional scam case ka evidence plan
+Fraud Detection~Fraud~I~Shopkeeper nakli note pehchaanta hai~Transaction patterns dekhna;Rules aur models tune karna;Cases investigate karna~Anomaly detection,Account takeover~Fake dataset me fraud rules likho
+Financial Cybersecurity~FinSec~I~Paise wale sanstha ki digital suraksha~Critical services protect karna;Regulatory controls follow karna;Fraud teams se jodna~Resilience rules,Transaction integrity~Fintech app ka risk map
+Banking Security~BankSec~A~Bank ke vault ke saath uske apps aur networks~Core banking access control;ATM aur channels monitor karna;Incidents report karna~Core banking,Messaging network security~Net-banking flow ka threat model
+Payment Security~PaySec~I~UPI ya card payment me beech me koi haath na maar sake~Payment data protect karna;Tokenisation lagana;Fraud signals dekhna~PCI DSS,Tokenisation,UPI safety~Payment flow diagram me controls mark karo
+Healthcare Cybersecurity~HealthSec~I~Marij ke record aur machines dono bachana~Patient data access control;Clinical uptime plan karna;Devices segment karna~Health data privacy,Clinical systems~Clinic ka ransomware continuity plan
+Aviation Cybersecurity~AvSec~A~Udaan se judi systems me galti ki jagah nahi~System domains separate karna;Supply chain assess karna;Safety teams se jodna~Airworthiness security,Airport IT~Airport systems ka dependency map
+Maritime Cybersecurity~Maritime~A~Samundar me jahaaz ka navigation surakshit~Onboard networks segment karna;GNSS anomalies samajhna;Port coordination~IMO guidance,Navigation systems~Ship network ka zone diagram
+Satellite Security~SatSec~A~Aasman ka relay tower: link aur ground station bachao~Command links protect karna;Ground segment harden karna;Interference monitor karna~Ground segment,Link encryption~Satellite system ke 3 segments ka threat model
+Aerospace Security~Aerospace~A~Space aur flight engineering me security shuru se~Requirements assurance karna;Components trace karna;Lifecycle risk manage karna~Space systems,Supply assurance~Mission ka security requirements list
+Defense Cybersecurity~DefCyber~A~Desh ki raksha systems ki digital dhaal~Strict compliance follow karna;Mission systems protect karna;Resilience exercise karna~CMMC,Mission assurance~Public CMMC levels ka summary
+Email Security~Email~B~Daak ghar jo nakli sender aur zehreeli chitthi roke~SPF DKIM DMARC set karna;Filters tune karna;Reported mails investigate karna~SPF,DKIM,DMARC~Apne test domain par DMARC monitor mode
+Messaging Security~Messaging~I~Chat app ki baat sirf do logon tak~Encryption samajhna;Accounts protect karna;Business usage policy banana~End-to-end encryption,Collaboration platforms~Messaging apps ka security comparison
+Supply Chain Security~SCRM~A~Khet se thali tak har kadi bharosemand~Suppliers map karna;Integrity verify karna;Incident clauses rakhna~Hardware provenance,NIST SP 800-161~Product ka supplier map aur risk
+Third-Party Security~3P Security~I~Bahar ke contractor ko sirf zaroori chaabi~Integrations review karna;Access time-bound dena;Offboarding verify karna~SaaS integrations,OAuth app review~Apne account se jude third-party apps audit
+Brand Protection~Brand~I~Apne naam ki nakli dukaan pakadna~Lookalike domains watch karna;Fake profiles report karna;Users ko warn karna~Typosquat monitoring,Takedown requests~Fictional brand ke lookalike patterns list
+Anti-Phishing Defense~Anti-Phish~B~Machli ka jaal pehchanna aur tod dena~Mail filtering lagana;Report button aur triage;Training measure karna~URL analysis,Phishing-resistant MFA~Phishing signs wala training poster
+Insider Threat Management~Insider~A~Ghar ke andar ke khatre, par privacy ka samman~Least privilege lagana;Risk signals proportionately dekhna;HR aur legal se coordinate~User activity monitoring,Offboarding~Offboarding checklist banao
+Physical Security Integration~PSIM~I~CCTV, access card aur IT logs ek saath~Badge aur login data correlate karna;Cameras secure karna;Joint response plan~Access control systems,Convergence~Badge-login mismatch scenario ka playbook
+Security Awareness Engineering~Human Risk~I~Sirf lecture nahi, aisi design ki sahi kaam aasaan ho~Behaviour measure karna;Nudges design karna;Programme improve karna~Behaviour design,Metrics~Awareness campaign plan aur metrics
+Product Security Incident Response Team~PSIRT~A~Product me kami mile to company ki emergency team~Reports triage karna;Fix aur CVE coordinate karna;Advisory publish karna~CVE process,Security advisories~Sample advisory likho
+Cybersecurity Resilience~Resilience~A~Boxer jo girkar bhi uth jaye~Critical functions pehchanna;Recovery exercise karna;Seekh kar adapt karna~NIST SP 800-160,Tabletop exercises~Ransomware tabletop exercise chalao
+`;
+
+/* ---------- Categories: shared "track" material (domain-specific material lives in CATALOGUE) ---------- */
+// key | name | orientation | prerequisites | tool ids | cert ids | role ids | analytical focus | programming need | beginner mistake | real-world use case | quiz[q, right, wrong, wrong, why]
+const CATS = [
+{k:'A',name:'Cybersecurity Fundamentals',short:'Fundamentals',o:['Foundation'],pre:['Computer basics','Files, accounts and passwords','How the internet works'],tools:['wireshark','virtualbox','bitwarden'],certs:['cc','secplus','gsec'],roles:['Cybersecurity Analyst','Security Consultant'],think:'Asset, threat aur impact ko jodkar sochna',code:'Shuru me zaroori nahi; baad me Python basics helpful',mistake:'Concepts skip karke seedha tools par kood jaana. Har tool se pehle likho ki wo kaunsa risk samjhata hai.',use:'Naya employee onboarding, company policy aur basic controls isi knowledge par khade hote hain.',quiz:['CIA triad me "Integrity" ka matlab?','Data bina authorisation badle nahi','Data hamesha secret rahe','System kabhi band na ho','Integrity = correctness. Secrecy confidentiality hai, uptime availability.']},
+{k:'B',name:'Network Security',short:'Network',o:['Defensive','Architecture'],pre:['IP address, ports, protocols','TCP vs UDP','DNS, HTTP, routing aur switching'],tools:['wireshark','nmap','pfsense','suricata','zeek','packettracer'],certs:['netplus','ccna','secplus','ccnpsec'],roles:['Network Security Engineer','SOC Analyst'],think:'Traffic flow ko end-to-end trace karna',code:'Bash / Python automation helpful',mistake:'Subnetting aur protocols samjhe bina firewall rules ratna. Pehle packet ka safar draw karo.',use:'Company branches, data-centre aur Wi-Fi ko segment karke ek compromise ko poore network me phailne se rokna.',quiz:['Default-deny firewall policy ka matlab?','Jo explicitly allow nahi, wo block','Sab allow, sirf known bad block','Firewall band rakhna','Default-deny attack surface chhota rakhta hai.']},
+{k:'C',name:'Offensive Security',short:'Offensive',o:['Offensive'],pre:['Networking fundamentals','Linux aur Windows basics','Web basics aur scripting','Written authorisation ka concept'],tools:['nmap','burp','zap','wireshark','metasploit','bloodhound','kali'],certs:['pentestplus','ejpt','pnpt','oscp','ceh','bscp'],roles:['Penetration Tester','Red Team Specialist','Security Researcher'],think:'Hypothesis banana, evidence se validate karna',code:'Python, Bash aur web ke liye JavaScript/SQL important',mistake:'Bina written permission ke kisi system ko "sirf check" karna. Yeh illegal ho sakta hai; sirf owned ya authorised labs.',use:'Product launch se pehle authorised assessment se serious weaknesses dhoondhkar fix karwana.',quiz:['Authorised test shuru karne se pehle sabse zaroori?','Written scope aur permission','Sabse naya tool','Target company ko surprise dena','Permission aur scope ke bina testing ethical hacking nahi hai.']},
+{k:'D',name:'Defensive Security',short:'Defensive',o:['Defensive'],pre:['Networking','Windows aur Linux logs','Common attack patterns ki samajh'],tools:['splunk','elastic','wazuh','sysmon','sigma','suricata','zeek'],certs:['secplus','cysaplus','btl1','sc200','gcih','cdsa'],roles:['SOC Analyst','Incident Responder','Blue Team Specialist'],think:'Noise me se signal aur context nikalna',code:'Query languages (SPL / KQL) aur Python bahut useful',mistake:'Har alert ko bina context ke close ya escalate karna. User, asset aur timeline pehle dekho.',use:'SOC 24x7 alerts triage karke incident ko business damage se pehle contain karta hai.',quiz:['False positive kya hai?','Alert aaya par activity malicious nahi thi','Attack hua par alert nahi aaya','Alert band kar dena','Attack miss hona false negative kehlata hai.']},
+{k:'E',name:'Application Security',short:'AppSec',o:['Defensive','Engineering'],pre:['HTTP aur browser kaise chalte hain','Ek programming language','Databases, APIs, JSON, Git'],tools:['burp','zap','semgrep','codeql','trivy','dtrack','git'],certs:['bscp','csslp','gweb','secplus'],roles:['Application Security Engineer','DevSecOps Engineer','Product Security Engineer'],think:'Data kahan se aata hai aur kispar bharosa kiya gaya',code:'Zaroori: kam se kam ek language achhe se padhni aani chahiye',mistake:'Scanner report ko final sach maan lena. Har finding manually verify karo aur root cause fix karo.',use:'Developers ke pipeline me checks lagakar bug ko production se pehle pakadna.',quiz:['SQL injection ka standard fix?','Parameterized queries','Error messages chhupana','Sirf client-side validation','Query structure aur data ko alag rakhna root cause fix hai.']},
+{k:'F',name:'Cloud Security',short:'Cloud',o:['Defensive','Architecture'],pre:['Networking aur Linux basics','Virtualisation','IAM concepts','Ek cloud provider ke core services'],tools:['prowler','scoutsuite','trivy','kubebench','falco','terraform','checkov'],certs:['ccsk','awssec','sc500','gcpsec','ccsp','cks'],roles:['Cloud Security Engineer','Security Architect','DevSecOps Engineer'],think:'Identity, configuration aur data exposure ko saath dekhna',code:'Terraform, Python aur CLI skills important',mistake:'Sochna ki cloud provider sab secure karega. Shared responsibility model padho.',use:'Hazaaron cloud resources me public exposure aur zyada permissions ko automatically pakadna.',quiz:['Shared responsibility model kya batata hai?','Provider aur customer ke alag security duties','Sab provider ki zimmedari','Sab customer ki zimmedari','Boundary service type (IaaS, PaaS, SaaS) ke saath badalti hai.']},
+{k:'G',name:'Digital Forensics and Incident Response',short:'DFIR',o:['Defensive','Investigation'],pre:['Operating systems aur file systems','Hashing','Logs aur timestamps','Legal authority ka concept'],tools:['autopsy','ftkimager','volatility','plaso','wireshark','eztools'],certs:['chfi','gcfe','gcfa','gcih','btl1'],roles:['Digital Forensics Investigator','Incident Responder'],think:'Evidence aur assumption ko alag rakhna',code:'Python se parsing helpful',mistake:'Original evidence par kaam karna. Hamesha verified copy par analysis karo aur har step likho.',use:'Breach ke baad kya, kab, kaise hua aur kya data prabhavit hua, yeh saboot se batana.',quiz:['Acquisition ke baad hash kyun lete hain?','Evidence badla nahi, yeh verify karne ke liye','Evidence encrypt karne ke liye','File size kam karne ke liye','Same hash integrity ka saboot hai.']},
+{k:'H',name:'Malware Analysis and Reverse Engineering',short:'Malware and RE',o:['Defensive','Research'],pre:['C programming','Computer architecture','Windows ya Linux internals','Isolated lab safety'],tools:['ghidra','ida','x64dbg','gdb','procmon','yara','jadx'],certs:['grem','pmat','ccd'],roles:['Malware Analyst','Reverse Engineer','Vulnerability Researcher'],think:'Chhote clues se program behaviour reconstruct karna',code:'Zaroori: C, Assembly padhna, Python',mistake:'Unknown sample ko apne main computer par kholna. Sirf isolated lab, aur beginner live malware se shuru na kare.',use:'Naye threat ka behaviour samajhkar detection rules aur cleanup steps banana.',quiz:['Static analysis kya hai?','Program ko bina chalaye jaanchna','Program ko chalakar dekhna','Antivirus install karna','Chalakar observe karna dynamic analysis hai.']},
+{k:'I',name:'Identity and Access Management',short:'Identity',o:['Defensive','Architecture'],pre:['Accounts, groups, permissions','Web aur HTTP basics','Directory ka concept'],tools:['keycloak','entra','bloodhound','pingcastle','vault'],certs:['sc300','okta','cidpro','secplus'],roles:['IAM Engineer','Security Architect'],think:'Kaun, kya, kyun aur kab tak access',code:'PowerShell / Python automation helpful',mistake:'"Abhi ke liye admin de do" permissions kabhi wapas na lena. Har access ka owner aur expiry rakho.',use:'Employee join, role change aur exit par access automatically sahi rakhna.',quiz:['Authentication aur authorisation me farq?','AuthN = kaun ho; AuthZ = kya kar sakte ho','Dono same hain','AuthN = permissions; AuthZ = password','Pehle pehchaan, phir permission.']},
+{k:'J',name:'Cryptography and Data Security',short:'Crypto and Data',o:['Defensive','Engineering'],pre:['Binary, bytes, encoding','Basic maths','Networking basics'],tools:['openssl','gpg','vault','hashcat-no','cyberchef','sqlite'],certs:['secplus','cipt','cdpse','cissp'],roles:['Security Architect','Application Security Engineer','GRC Analyst'],think:'Kis threat se kaunsa data bachana hai',code:'Python helpful; implementation roles me zaroori',mistake:'Apna khud ka encryption algorithm banana. Vetted libraries aur standards use karo.',use:'Customer data, payments aur backups ko encryption aur key control se bachana.',quiz:['Hashing aur encryption me farq?','Hash one-way hai; encryption key se reversible','Dono reversible hain','Hash ko key se decrypt karte hain','Isi liye passwords encrypt nahi, hash kiye jaate hain.']},
+{k:'K',name:'IoT, OT and Industrial Security',short:'IoT and OT',o:['Defensive','Industrial'],pre:['Networking','Electronics aur embedded basics','Industrial process aur safety ki samajh'],tools:['wireshark','openplc','binwalk','grassmarlin-x','nmaplab'],certs:['gicsp','iec62443','grid'],roles:['IoT Security Specialist','OT/ICS Security Specialist'],think:'Safety aur uptime ko security ke saath tolna',code:'C aur Python helpful',mistake:'Live industrial device ko IT server ki tarah scan karna. Sirf simulators aur apni lab.',use:'Plant ki machines ko remote access aur network gadbad se safe rakhna bina production roke.',quiz:['OT me aam taur par pehli priority?','Safety aur availability','Sirf secrecy','Naye features','OT me failure ka physical asar ho sakta hai.']},
+{k:'L',name:'Mobile and Endpoint Security',short:'Mobile and Endpoint',o:['Defensive'],pre:['Operating system basics','Users aur permissions','Command line'],tools:['sysmon','osquery','intune','lynis','adb','wazuh'],certs:['secplus','md102','gcwn','linuxplus'],roles:['Cybersecurity Analyst','Incident Responder','Security Consultant'],think:'Normal device behaviour jaanna',code:'PowerShell aur Bash helpful',mistake:'Hardening script bina test kiye sab devices par chalana. Pehle pilot group aur rollback plan.',use:'Remote employees ke laptops aur phones ko ek baseline par rakhna.',quiz:['Full disk encryption sabse zyada kab bachata hai?','Device chori ya kho jaye (band haalat me)','Logged-in user phishing link khole','DDoS attack','Unlocked chalte system par files accessible hoti hain.']},
+{k:'M',name:'Governance, Risk and Compliance',short:'GRC',o:['Governance'],pre:['Security fundamentals','Business processes','Clear writing'],tools:['spreadsheet','eramba','ciscat','csfdocs'],certs:['cisa','cism','crisc','cgrc','iso27001la','cissp'],roles:['GRC Analyst','Security Consultant','Security Architect'],think:'Requirement ko evidence aur risk se jodna',code:'Zaroori nahi; spreadsheets aur automation helpful',mistake:'Compliance checkbox ko security samajhna. Control sach me kaam karta hai ya nahi, evidence maango.',use:'Customer aur regulator ko saboot dena ki risks manage ho rahe hain.',quiz:['Residual risk kya hai?','Controls lagane ke baad bacha risk','Controls se pehle ka risk','Zero risk','Risk shayad hi kabhi zero hota hai.']},
+{k:'N',name:'AI and Emerging Technology Security',short:'AI and Emerging',o:['Defensive','Research'],pre:['Security fundamentals','Python','APIs aur cloud basics','ML ya distributed-system basics'],tools:['garak','pyrit','promptfoo','slither','semgrep'],certs:['secaiplus','aaism','secplus'],roles:['AI Security Specialist','Security Researcher'],think:'Nayi technology me purane trust-boundary sawaal poochna',code:'Python zaroori; Web3 me Solidity',mistake:'Model ke prompt ko security boundary samajhna. Permissions aur approvals code me enforce karo.',use:'AI assistant ko company data aur tools dene se pehle limits aur tests lagana.',quiz:['Prompt injection ke khilaf mazboot control?','Tools ko least privilege aur sensitive action par human approval','System prompt me "please be safe" likhna','Model ka naam chhupana','Instructions akele enforce nahi hote.']},
+{k:'O',name:'Specialized Security Fields',short:'Specialized',o:['Specialist'],pre:['Strong security fundamentals','Us industry ke systems ki samajh','Regulations ki awareness'],tools:['misp','opencti','attack','spreadsheet','wireshark'],certs:['secplus','gcti','cissp','cfe'],roles:['Threat Intelligence Analyst','Security Consultant','GRC Analyst'],think:'Industry context me risk samajhna',code:'Role par depend; Python helpful',mistake:'Industry samjhe bina generic controls copy karna. Pehle business process seekho.',use:'Bank, hospital, airline jaise sectors ke khaas khatron ke liye controls banana.',quiz:['Actionable intelligence kaisi hoti hai?','Relevant, timely aur decision me madad karne wali','Sirf badi IOC list','Bina source wali khabar','Context ke bina data intelligence nahi.']}
+];
+
+/* ---------- Tools: [name, what it does, why used, learn URL] ---------- */
+const TOOLS = {
+wireshark:['Wireshark','Network packets capture aur decode karta hai','Traffic me actually kya hua, yeh dikhata hai','https://www.wireshark.org/docs/'],
+nmap:['Nmap','Hosts aur open services discover karta hai (sirf authorised networks)','Inventory aur exposure check','https://nmap.org/book/'],
+nmaplab:['Nmap (lab only)','Lab devices ki service inventory','Live OT par active scan risky hai','https://nmap.org/book/'],
+virtualbox:['VirtualBox','Virtual machines chalata hai','Safe, resettable lab','https://www.virtualbox.org/wiki/Documentation'],
+bitwarden:['Bitwarden','Password manager','Unique passwords aur MFA habits','https://bitwarden.com/help/'],
+pfsense:['pfSense','Firewall / router platform','Rules aur segmentation practice','https://docs.netgate.com/pfsense/en/latest/'],
+suricata:['Suricata','IDS/IPS engine','Network detection rules','https://docs.suricata.io/'],
+zeek:['Zeek','Traffic se structured logs banata hai','Investigation aur hunting','https://docs.zeek.org/'],
+packettracer:['Cisco Packet Tracer','Network simulator','Hardware ke bina practice','https://www.netacad.com/'],
+burp:['Burp Suite','Web traffic proxy aur testing toolkit','Authorised web/API assessment','https://portswigger.net/web-security'],
+zap:['ZAP','Open-source web app scanner aur proxy','DAST aur learning','https://www.zaproxy.org/docs/'],
+metasploit:['Metasploit Framework','Authorised validation framework','Lab me impact verify karna','https://docs.rapid7.com/metasploit/'],
+bloodhound:['BloodHound','Directory permission relationships ka graph','Risky identity paths fix karna','https://bloodhound.specterops.io/'],
+kali:['Kali Linux','Security testing distribution','Tools ek jagah; lab VM me chalao','https://www.kali.org/docs/'],
+splunk:['Splunk','Log search aur SIEM platform','Alerts aur investigation','https://docs.splunk.com/'],
+elastic:['Elastic Security','Search, SIEM aur endpoint platform','Log analytics practice','https://www.elastic.co/guide/index.html'],
+wazuh:['Wazuh','Open-source SIEM/XDR','Free lab SOC','https://documentation.wazuh.com/'],
+sysmon:['Sysmon','Detailed Windows system events','Endpoint visibility','https://learn.microsoft.com/sysinternals/downloads/sysmon'],
+sigma:['Sigma','Vendor-neutral detection rule format','Rules share aur version karna','https://sigmahq.io/docs/'],
+semgrep:['Semgrep','Pattern-based static analysis','Code bugs jaldi pakadna','https://semgrep.dev/docs/'],
+codeql:['CodeQL','Code ko query karne wala analysis engine','Variant analysis','https://codeql.github.com/docs/'],
+trivy:['Trivy','Images, dependencies aur IaC scanner','Pipeline checks','https://trivy.dev/'],
+dtrack:['OWASP Dependency-Track','SBOM based component tracking','Supply chain risk','https://docs.dependencytrack.org/'],
+git:['Git','Version control','Review, history aur teamwork','https://git-scm.com/doc'],
+prowler:['Prowler','Cloud security checks','Misconfiguration reports','https://docs.prowler.com/'],
+scoutsuite:['ScoutSuite','Multi-cloud configuration auditing','Posture review','https://github.com/nccgroup/ScoutSuite'],
+kubebench:['kube-bench','Kubernetes CIS checks','Cluster hardening','https://github.com/aquasecurity/kube-bench'],
+falco:['Falco','Runtime threat detection','Containers me suspicious behaviour','https://falco.org/docs/'],
+terraform:['Terraform','Infrastructure as Code','Repeatable, reviewable infra','https://developer.hashicorp.com/terraform/docs'],
+checkov:['Checkov','IaC policy scanner','Deploy se pehle galti pakadna','https://www.checkov.io/'],
+autopsy:['Autopsy','Disk forensics platform','Artefact analysis','https://www.autopsy.com/'],
+ftkimager:['FTK Imager','Forensic imaging aur preview','Evidence copy','https://www.exterro.com/digital-forensics-software/ftk-imager'],
+volatility:['Volatility','Memory image analysis','Running processes aur artefacts','https://volatilityfoundation.org/'],
+plaso:['Plaso','Super timeline generator','Events ko time order me lana','https://plaso.readthedocs.io/'],
+eztools:["Eric Zimmerman's Tools",'Windows artefact parsers','Registry, MFT, event analysis','https://ericzimmerman.github.io/'],
+ghidra:['Ghidra','Reverse engineering suite','Disassembly aur decompilation','https://github.com/NationalSecurityAgency/ghidra'],
+ida:['IDA','Interactive disassembler','Binary analysis','https://hex-rays.com/documentation'],
+x64dbg:['x64dbg','Windows debugger','Runtime inspection','https://help.x64dbg.com/'],
+gdb:['GDB','GNU debugger','Linux program analysis','https://sourceware.org/gdb/documentation/'],
+procmon:['Process Monitor','File, registry, process activity','Behaviour observation','https://learn.microsoft.com/sysinternals/downloads/procmon'],
+yara:['YARA','Pattern matching rules','Samples classify aur detect','https://yara.readthedocs.io/'],
+jadx:['jadx','Android APK decompiler','App review','https://github.com/skylot/jadx'],
+keycloak:['Keycloak','Open-source identity provider','SSO, SAML, OIDC practice','https://www.keycloak.org/documentation'],
+entra:['Microsoft Entra ID','Cloud identity service','Conditional access aur SSO','https://learn.microsoft.com/entra/identity/'],
+pingcastle:['PingCastle','Active Directory health assessment','Authorised AD risk review','https://www.pingcastle.com/documentation/'],
+vault:['HashiCorp Vault','Secrets aur keys management','Hardcoded secrets hatana','https://developer.hashicorp.com/vault/docs'],
+openssl:['OpenSSL','Crypto toolkit','Certificates aur TLS samajhna','https://docs.openssl.org/'],
+gpg:['GnuPG','Encryption aur signing','Files sign/verify','https://gnupg.org/documentation/'],
+'hashcat-no':['hashlib (Python)','Hash functions library','Integrity aur hashing practice','https://docs.python.org/3/library/hashlib.html'],
+cyberchef:['CyberChef','Encoding aur data transforms','Data jaldi samajhna','https://github.com/gchq/CyberChef'],
+sqlite:['PostgreSQL','Relational database','Roles aur audit practice','https://www.postgresql.org/docs/'],
+openplc:['OpenPLC','Open-source PLC runtime','Safe PLC lab','https://autonomylogic.com/'],
+binwalk:['Binwalk','Firmware image analysis','Components extract karna','https://github.com/ReFirmLabs/binwalk'],
+'grassmarlin-x':['Malcolm','Network traffic analysis suite (ICS parsers)','Passive OT visibility','https://malcolm.fyi/'],
+osquery:['osquery','Endpoint ko SQL se query karna','Fleet visibility','https://osquery.readthedocs.io/'],
+intune:['Microsoft Intune','Device management','Policies aur compliance','https://learn.microsoft.com/mem/intune/'],
+lynis:['Lynis','Linux security auditing','Hardening checks','https://cisofy.com/lynis/'],
+adb:['Android Debug Bridge','Test device se communicate','Android lab','https://developer.android.com/tools/adb'],
+spreadsheet:['Spreadsheet','Registers aur evidence tracking','GRC ka basic hathiyar','https://support.google.com/docs/'],
+eramba:['eramba','GRC platform','Risks, controls, audits','https://www.eramba.org/'],
+ciscat:['CIS-CAT Lite','CIS Benchmark assessment','Baseline evidence','https://www.cisecurity.org/cybersecurity-tools'],
+csfdocs:['NIST CSF 2.0 Tools','Framework profiles aur references','Standard structure','https://www.nist.gov/cyberframework'],
+garak:['garak','LLM vulnerability scanner (own models)','Repeatable AI tests','https://github.com/NVIDIA/garak'],
+pyrit:['PyRIT','AI red-teaming framework','Authorised AI evaluation','https://github.com/Azure/PyRIT'],
+promptfoo:['promptfoo','LLM app testing','Regression tests','https://www.promptfoo.dev/docs/intro/'],
+slither:['Slither','Solidity static analyser','Contract review','https://github.com/crytic/slither'],
+misp:['MISP','Threat intel sharing platform','Indicators manage karna','https://www.misp-project.org/documentation/'],
+opencti:['OpenCTI','Threat intelligence knowledge platform','Relationships track karna','https://docs.opencti.io/'],
+attack:['MITRE ATT&CK Navigator','Adversary technique matrix','Common language aur coverage','https://attack.mitre.org/']
+};
+
+/* ---------- Certifications: id:[name, issuer, level, group, validates, audience, prerequisite note, official URL, checked] ----------
+   checked = date the status was looked up; empty = NOT re-verified in this build, confirm on the official page. */
+const CERTS = {
+cc:['Certified in Cybersecurity (CC)','ISC2','Beginner','Fundamentals','Entry-level security principles','Bilkul naye learners','Work experience required nahi','https://www.isc2.org/certifications/cc'],
+secplus:['CompTIA Security+ (SY0-801, V8)','CompTIA','Beginner','Fundamentals','Core security skills across domains','Foundation ke baad entry-level roles','Hands-on experience recommended (mandatory nahi)','https://www.comptia.org/en-us/certifications/security/v8/','2026-11-30'],
+gsec:['GIAC Security Essentials (GSEC)','GIAC','Intermediate','Fundamentals','Hands-on security essentials','Practitioners','Formal prerequisite official page par check karo','https://www.giac.org/certifications/security-essentials-gsec/'],
+netplus:['CompTIA Network+','CompTIA','Beginner','Network security','Networking foundations','Networking se shuru karne wale','Recommended experience official page par','https://www.comptia.org/en-us/certifications/network/'],
+ccna:['Cisco Certified Network Associate (CCNA)','Cisco','Beginner','Network security','Networking fundamentals aur basic security','Network roles','No formal prerequisite','https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html'],
+ccnpsec:['CCNP Security','Cisco','Advanced','Network security','Enterprise security implementation','Experienced network engineers','Core + concentration exams','https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html'],
+ejpt:['eJPT','INE Security','Beginner','Offensive security','Practical junior penetration testing','Pentest beginners','No formal prerequisite','https://ine.com/security/certifications/ejpt-certification'],
+pentestplus:['CompTIA PenTest+','CompTIA','Intermediate','Offensive security','Penetration testing process','Junior testers','Recommended experience official page par','https://www.comptia.org/en-us/certifications/pentest/'],
+ceh:['Certified Ethical Hacker (CEH)','EC-Council','Intermediate','Offensive security','Ethical hacking knowledge','Ethical hacking learners','Eligibility rules official page par check karo','https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/'],
+pnpt:['Practical Network Penetration Tester (PNPT)','TCM Security','Intermediate','Offensive security','Practical network pentest aur report','Hands-on learners','No formal prerequisite','https://certifications.tcm-sec.com/pnpt/'],
+oscp:['OSCP / OSCP+','OffSec','Advanced','Offensive security','Proctored practical penetration testing','Strong fundamentals wale','Course/exam terms official page par','https://www.offsec.com/courses/pen-200/'],
+bscp:['Burp Suite Certified Practitioner','PortSwigger','Intermediate','Application security','Practical web security testing','Web testers','Web Security Academy practice recommended','https://portswigger.net/web-security/certification'],
+csslp:['Certified Secure Software Lifecycle Professional (CSSLP)','ISC2','Advanced','Application security','Secure SDLC','Experienced developers / AppSec','Professional experience required','https://www.isc2.org/certifications/csslp'],
+gweb:['GIAC Certified Web Application Defender (GWEB)','GIAC','Specialist','Application security','Web app defence','Developers, AppSec','Official page dekho','https://www.giac.org/certifications/certified-web-application-defender-gweb/'],
+cysaplus:['CompTIA CySA+','CompTIA','Intermediate','Defensive security','Security operations aur analysis','SOC analysts','Recommended experience official page par','https://www.comptia.org/en-us/certifications/cybersecurity-analyst/'],
+btl1:['Blue Team Level 1 (BTL1)','Security Blue Team','Beginner','Defensive security','Practical defensive skills','SOC beginners','No formal prerequisite','https://www.securityblue.team/certifications/blue-team-level-1'],
+cdsa:['HTB Certified Defensive Security Analyst (CDSA)','Hack The Box','Intermediate','Defensive security','Practical SOC investigation','Blue team learners','Required learning path complete karna hota hai','https://academy.hackthebox.com/'],
+sc200:['Microsoft Security Operations Analyst Associate (SC-200)','Microsoft','Intermediate','Defensive security','Microsoft security operations','Microsoft SOC analysts','Status official page par recheck karo','https://learn.microsoft.com/credentials/certifications/security-operations-analyst/'],
+gcih:['GIAC Certified Incident Handler (GCIH)','GIAC','Advanced','Defensive security','Incident handling','Responders','Official page dekho','https://www.giac.org/certifications/certified-incident-handler-gcih/'],
+ccsk:['Certificate of Cloud Security Knowledge (CCSK) — knowledge certificate','Cloud Security Alliance','Beginner','Cloud security','Vendor-neutral cloud security knowledge','Cloud beginners','No work experience requirement','https://cloudsecurityalliance.org/education/ccsk'],
+awssec:['AWS Certified Security – Specialty (SCS-C03)','Amazon Web Services','Vendor-specific','Cloud security','AWS workload security','AWS experience wale','Recommended experience official page par','https://aws.amazon.com/certification/certified-security-specialty/','2026-11-30'],
+sc500:['Microsoft SC-500 (Cloud and AI Security) — successor path to retired AZ-500','Microsoft','Vendor-specific','Cloud security','Azure cloud aur AI security engineering','Azure engineers','AZ-500 31 Aug 2026 ko retire hua (verified). SC-500 ki current details official page par confirm karo','https://learn.microsoft.com/credentials/'],
+gcpsec:['Professional Cloud Security Engineer','Google Cloud','Vendor-specific','Cloud security','GCP security','GCP practitioners','Recommended experience official page par','https://cloud.google.com/learn/certification/cloud-security-engineer'],
+ccsp:['Certified Cloud Security Professional (CCSP)','ISC2','Advanced','Cloud security','Cloud security architecture aur operations','Experienced professionals','Professional experience required','https://www.isc2.org/certifications/ccsp'],
+cks:['Certified Kubernetes Security Specialist (CKS)','CNCF / Linux Foundation','Specialist','Cloud security','Kubernetes security (practical)','Kubernetes admins','CKA pehle pass karna zaroori','https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/'],
+chfi:['Computer Hacking Forensic Investigator (CHFI)','EC-Council','Intermediate','Digital forensics','Forensic investigation knowledge','Forensics learners','Eligibility official page par','https://www.eccouncil.org/train-certify/computer-hacking-forensic-investigator-chfi/'],
+gcfe:['GIAC Certified Forensic Examiner (GCFE)','GIAC','Specialist','Digital forensics','Windows forensics','Examiners','Official page dekho','https://www.giac.org/certifications/certified-forensic-examiner-gcfe/'],
+gcfa:['GIAC Certified Forensic Analyst (GCFA)','GIAC','Advanced','Digital forensics','Advanced incident forensics','DFIR analysts','Official page dekho','https://www.giac.org/certifications/certified-forensic-analyst-gcfa/'],
+grem:['GIAC Reverse Engineering Malware (GREM)','GIAC','Specialist','Digital forensics','Malware reverse engineering','Malware analysts','Official page dekho','https://www.giac.org/certifications/reverse-engineering-malware-grem/'],
+pmat:['Practical Malware Analysis & Triage — training course','TCM Security','Beginner','Digital forensics','Course: practical triage skills','Malware beginners','Yeh training course hai; certification status official page par dekho','https://academy.tcm-sec.com/'],
+ccd:['CyberDefenders CCD','CyberDefenders','Intermediate','Defensive security','Practical cyber defence investigation','Blue team','Official page dekho','https://cyberdefenders.org/'],
+sc300:['Microsoft Identity and Access Administrator Associate (SC-300)','Microsoft','Vendor-specific','Identity security','Entra ID administration','IAM admins','Status official page par recheck karo','https://learn.microsoft.com/credentials/certifications/identity-and-access-administrator/'],
+okta:['Okta Certified Professional','Okta','Vendor-specific','Identity security','Okta platform basics','Okta admins','Current exam terms official page par','https://www.okta.com/services/certification/'],
+cidpro:['CIDPRO','IDPro','Intermediate','Identity security','Vendor-neutral digital identity','Identity professionals','Official page dekho','https://idpro.org/cidpro/'],
+cipt:['Certified Information Privacy Technologist (CIPT)','IAPP','Intermediate','Governance and compliance','Privacy in technology','Privacy engineers','Official page dekho','https://iapp.org/certify/cipt/'],
+cdpse:['Certified Data Privacy Solutions Engineer (CDPSE)','ISACA','Advanced','Governance and compliance','Privacy solutions','Privacy/tech professionals','Experience rules official page par','https://www.isaca.org/credentialing/cdpse'],
+cisa:['Certified Information Systems Auditor (CISA)','ISACA','Advanced','Governance and compliance','IS audit','Auditors','Certification ke liye work experience required','https://www.isaca.org/credentialing/cisa'],
+cism:['Certified Information Security Manager (CISM)','ISACA','Advanced','Governance and compliance','Security management','Managers','Work experience required','https://www.isaca.org/credentialing/cism'],
+crisc:['Certified in Risk and Information Systems Control (CRISC)','ISACA','Advanced','Governance and compliance','IT risk','Risk professionals','Work experience required','https://www.isaca.org/credentialing/crisc'],
+cgrc:['Certified in Governance, Risk and Compliance (CGRC)','ISC2','Intermediate','Governance and compliance','Authorisation aur GRC','GRC analysts','Experience required; official page dekho','https://www.isc2.org/certifications/cgrc'],
+iso27001la:['ISO/IEC 27001 Lead Auditor','PECB (and other accredited bodies)','Specialist','Governance and compliance','ISMS auditing','Auditors','Body ke hisaab se alag','https://pecb.com/'],
+cissp:['Certified Information Systems Security Professional (CISSP)','ISC2','Advanced','Fundamentals','Broad security leadership aur architecture','Experienced professionals','5 saal relevant experience (waiver rules 2026 me badle; official page dekho)','https://www.isc2.org/certifications/cissp','2026-11-30'],
+gicsp:['Global Industrial Cyber Security Professional (GICSP)','GIAC','Specialist','Industrial security','ICS security foundations','IT/OT engineers','Official page dekho','https://www.giac.org/certifications/global-industrial-cyber-security-professional-gicsp/'],
+iec62443:['ISA/IEC 62443 Cybersecurity Certificate Program','ISA','Specialist','Industrial security','62443 knowledge (certificates)','OT professionals','Course/exam sequence official page par','https://www.isa.org/certification/certificate-programs/isa-iec-62443-cybersecurity-certificate-program'],
+grid:['GIAC Response and Industrial Defense (GRID)','GIAC','Advanced','Industrial security','ICS active defence','OT defenders','Official page dekho','https://www.giac.org/certifications/response-industrial-defense-grid/'],
+md102:['Microsoft Endpoint Administrator Associate (MD-102)','Microsoft','Vendor-specific','Defensive security','Endpoint administration','Endpoint admins','Status official page par recheck karo','https://learn.microsoft.com/credentials/certifications/modern-desktop/'],
+gcwn:['GIAC Certified Windows Security Administrator (GCWN)','GIAC','Specialist','Defensive security','Windows security','Windows admins','Official page dekho','https://www.giac.org/certifications/certified-windows-security-administrator-gcwn/'],
+linuxplus:['CompTIA Linux+','CompTIA','Beginner','Fundamentals','Linux administration','Linux learners','Recommended experience official page par','https://www.comptia.org/en-us/certifications/linux/'],
+secaiplus:['CompTIA SecAI+','CompTIA','Intermediate','AI security','Securing AI aur AI in security','Security practitioners','Current details official page par','https://www.comptia.org/en/certifications/secai/','2026-11-30'],
+aaism:['Advanced in AI Security Management (AAISM)','ISACA','Advanced','AI security','AI security management','Experienced security managers','Prerequisite certification required; official page dekho','https://www.isaca.org/credentialing/aaism'],
+gcti:['GIAC Cyber Threat Intelligence (GCTI)','GIAC','Specialist','Defensive security','Threat intelligence analysis','CTI analysts','Official page dekho','https://www.giac.org/certifications/cyber-threat-intelligence-gcti/'],
+cfe:['Certified Fraud Examiner (CFE)','ACFE','Specialist','Governance and compliance','Fraud examination','Fraud investigators','Eligibility official page par','https://www.acfe.com/cfe-credential']
+};
+
+const PLATFORMS=[['TryHackMe','Guided beginner rooms: Linux, networking, SOC, pentest','https://tryhackme.com/'],['Hack The Box Academy','Structured modules aur practical labs','https://academy.hackthebox.com/'],['PortSwigger Web Security Academy','Free web security theory aur labs','https://portswigger.net/web-security'],['OverTheWire','Linux command line wargames','https://overthewire.org/wargames/'],['Blue Team Labs Online','Defensive investigation challenges','https://blueteamlabs.online/'],['CyberDefenders','DFIR aur SOC datasets','https://cyberdefenders.org/'],['OWASP Juice Shop','Apne machine par vulnerable web app','https://owasp.org/www-project-juice-shop/']];
+const PLATFORM_FOR={A:[0,3],B:[0,1],C:[0,1,2,6],D:[4,5,0],E:[2,6],F:[0,1],G:[5,4],H:[5,1],I:[0,1],J:[3,0],K:[0,1],L:[3,0],M:[0,5],N:[1,2],O:[0,5]};
+const REFS={A:['https://www.nist.gov/cyberframework','https://www.cisa.gov/topics/cybersecurity-best-practices'],B:['https://csrc.nist.gov/publications','https://www.rfc-editor.org/'],C:['https://owasp.org/www-project-web-security-testing-guide/','https://csrc.nist.gov/pubs/sp/800/115/final'],D:['https://attack.mitre.org/','https://csrc.nist.gov/pubs/sp/800/61/r3/final'],E:['https://owasp.org/www-project-top-ten/','https://owasp.org/www-project-application-security-verification-standard/'],F:['https://cloudsecurityalliance.org/research/guidance','https://csrc.nist.gov/publications'],G:['https://csrc.nist.gov/pubs/sp/800/86/final','https://www.swgde.org/'],H:['https://attack.mitre.org/','https://yara.readthedocs.io/'],I:['https://pages.nist.gov/800-63-4/','https://oauth.net/2/'],J:['https://csrc.nist.gov/projects/post-quantum-cryptography','https://cheatsheetseries.owasp.org/'],K:['https://csrc.nist.gov/pubs/sp/800/82/r3/final','https://www.cisa.gov/topics/industrial-control-systems'],L:['https://mas.owasp.org/','https://www.cisecurity.org/cis-benchmarks'],M:['https://www.iso.org/standard/27001','https://www.nist.gov/cyberframework'],N:['https://www.nist.gov/itl/ai-risk-management-framework','https://genai.owasp.org/','https://atlas.mitre.org/'],O:['https://www.cisa.gov/','https://www.first.org/']};
+
+/* ---------- Careers: name|domains|programming|technologies|stages(;)|certs|project|portfolio|next ---------- */
+const CAREERS=`Cybersecurity Analyst|Introduction to Cybersecurity,Security Operations Fundamentals,Log Analysis,Vulnerability Assessment|Python basics|SIEM, scanner, ticketing|Computer + networking;Linux and Windows;Security fundamentals;SIEM and vulnerability basics;Pick a specialization|cc,secplus|Home lab with asset list and monitoring|3 investigation notes and a risk register|SOC Analyst, GRC Analyst
+SOC Analyst|Security Operations Center,Security Alert Triage,Log Analysis,SIEM Engineering,Incident Response|Query languages, some Python|Splunk, Elastic, Wazuh, Sysmon|Networking;Windows and Linux logs;Triage method;SIEM queries and detections;Incident handling|secplus,btl1,cysaplus|Home SOC with Wazuh|Triage reports, detection rules|Threat Hunting, Detection Engineering
+Penetration Tester|Penetration Testing,Web Application Penetration Testing,Network Penetration Testing,Penetration Testing Reporting|Python, Bash, JavaScript, SQL|Burp Suite, Nmap, Kali|Networking and Linux;Web and scripting;Guided authorised labs;Methodology and reporting;Web, network or cloud focus|ejpt,pentestplus,pnpt,oscp|Full report on a vulnerable VM|Sanitised lab reports and writeups|Red Team Operations, Application Security
+Red Team Specialist|Red Team Operations,Adversary Simulation,Active Directory Security,Purple Team Operations|Python, PowerShell, C basics|ATT&CK, lab C2 concepts, BloodHound|Pentest experience;AD and Windows internals;ATT&CK based planning;Safe exercise design;Lead engagements|oscp|Exercise plan with rules of engagement|Emulation plan plus detection notes|Adversary Simulation, Security Consultant
+Blue Team Specialist|Blue Team Security,Endpoint Hardening,Threat Detection,Incident Response|PowerShell, Python|Wazuh, Sysmon, Sigma|Networking and OS;Hardening;Monitoring;Detection and response;Architecture|secplus,btl1,cdsa|Harden and monitor a small lab|Before and after hardening report|Detection Engineering, Defensive Security Architecture
+Purple Team Specialist|Purple Team Operations,Detection Engineering,Security Control Validation,Adversary Simulation|Python, query languages|ATT&CK, Sigma, SIEM|SOC or pentest base;Learn the other side;ATT&CK mapping;Detection testing;Programme leadership|cysaplus,pentestplus|Technique to detection coverage matrix|Detection test cases|Detection Engineering
+Cloud Security Engineer|Cloud Security,Cloud Identity Security,Kubernetes Security,Infrastructure as Code Security|Python, Terraform|Prowler, Terraform, Trivy|Networking and Linux;One cloud provider;IAM and logging;IaC and containers;Multi-cloud design|ccsk,awssec,sc500,ccsp|Secure landing zone in a free tier|IaC repository with policy checks|Security Architect
+Application Security Engineer|Application Security,Secure Coding,Threat Modeling,API Security|One backend language, JavaScript, SQL|Burp, Semgrep, CodeQL|Programming;Web and HTTP;OWASP Top 10 and fixes;Code review and threat modelling;Programme building|bscp,csslp|Fix bugs in a demo app|Pull requests with security fixes|Product Security, DevSecOps
+Network Security Engineer|Network Security,Firewall Engineering,Secure Network Design,IDS and IPS|Python, Bash|pfSense, Wireshark, Suricata|Networking deeply;Routing and switching;Firewalls and VPN;Monitoring and NAC;Zero trust design|netplus,ccna,ccnpsec|Segmented lab network|Diagrams and rule documentation|Security Architect
+Security Architect|Security Architecture Fundamentals,Zero Trust Security,Defensive Security Architecture,Threat Modeling|Reading code and IaC|Diagramming, cloud, IAM|Years in engineering or operations;Cross-domain breadth;Threat modelling;Design reviews;Enterprise architecture|cissp,ccsp|Reference architecture for a fictional firm|Design decision records|Security leadership
+Digital Forensics Investigator|Digital Forensics,Disk Forensics,Memory Forensics,Chain of Custody,Forensic Reporting|Python for parsing|Autopsy, Volatility, Plaso|OS and file systems;Evidence handling;Disk and memory analysis;Timelines and reporting;Mobile or cloud focus|chfi,gcfe,gcfa|Investigate a public practice image|Case report with chain of custody|Incident Response, Malware Forensics
+Malware Analyst|Malware Analysis,Static Malware Analysis,Dynamic Malware Analysis,Behavioral Analysis|C, Python, Assembly reading|Ghidra, Procmon, YARA|C and OS internals;Isolated lab safety;Static and dynamic analysis;Reverse engineering;Family research|grem|Triage workflow on safe samples|Reports and YARA rules|Reverse Engineering, Threat Research
+Reverse Engineer|Reverse Engineering,Assembly Language Fundamentals,Debugging and Program Analysis,Firmware Analysis|C/C++, Assembly, Python|Ghidra, IDA, GDB, x64dbg|C programming;Architecture and assembly;Debuggers;Complex binaries;Firmware or platform focus|grem|Reverse your own compiled programs|Annotated analysis writeups|Vulnerability Research
+Threat Intelligence Analyst|Cyber Threat Intelligence,Threat Research,Digital Threat Intelligence|Python helpful|MISP, OpenCTI, ATT&CK|Security basics;Intelligence cycle;Source evaluation;ATT&CK analysis;Strategic reporting|gcti|Intel brief from public reporting|Briefs with confidence levels|Threat Hunting
+Incident Responder|Incident Response,Endpoint Incident Response,Memory Forensics,Cloud Incident Response|Python, PowerShell|EDR, SIEM, Volatility|OS and networking;SOC triage;Containment and recovery;Forensics;Crisis leadership|gcih,btl1|Playbooks and a tabletop exercise|Post-incident review samples|Digital Forensics
+GRC Analyst|Governance, Risk and Compliance,Security Auditing,ISO 27001,Cyber Risk Management|Not required|Spreadsheets, GRC platform|Security basics;Risk and controls;Frameworks;Audit and evidence;Sector focus|cc,cgrc,cisa|Risk register and gap assessment|Policy and audit samples|Security Consultant
+IAM Engineer|Identity and Access Management,Active Directory Security,Single Sign-On,Privileged Access Management|PowerShell, Python|Keycloak, Entra ID, Vault|Accounts and directory;Protocols (SAML, OIDC);SSO and MFA;PAM and governance;Identity architecture|sc300,cidpro,okta|SSO lab with two apps|Access model documentation|Security Architect
+DevSecOps Engineer|DevSecOps,Software Supply Chain Security,Container Security,Infrastructure as Code Security|Python, Bash, YAML|Git, CI/CD, Trivy, Semgrep|Linux and Git;CI/CD;Security scans;Supply chain;Platform engineering|secplus,cks|Secured CI pipeline|Public pipeline repository|Product Security
+IoT Security Specialist|IoT Security,Embedded Systems Security,Firmware Security,Hardware Security|C, Python|Binwalk, Wireshark|Electronics and networking;Embedded programming;Firmware;Device threat modelling;Product focus|secplus|Secure own dev-board project|Threat model plus fixes|Hardware Security
+OT/ICS Security Specialist|Operational Technology Security,Industrial Control Systems Security,SCADA Security,PLC Security|Python helpful|OpenPLC, Malcolm|Networking;Industrial processes and safety;Protocols and Purdue model;Monitoring and response;Sector focus|gicsp,iec62443,grid|OT lab simulator and zone design|Architecture documents|Critical Infrastructure Security
+AI Security Specialist|AI Security,LLM Security,AI Threat Modeling,Prompt Injection Defense|Python|garak, PyRIT, promptfoo|Security and Python;ML basics;LLM application design;AI testing;Governance or research|secaiplus,aaism|Guardrailed LLM app with tests|Evaluation reports|AI Red Teaming
+Product Security Engineer|Product Security,Threat Modeling,Product Security Incident Response Team,Secure Software Development Life Cycle|One or two languages|SAST, SBOM tools|Software engineering;Secure design;Testing and SBOM;Vulnerability handling;Product leadership|csslp|Disclosure policy and threat model|Design review samples|Security Architect
+Security Researcher|Security Research,Vulnerability Research,Reverse Engineering|C, Python|Fuzzers, debuggers, CodeQL|Strong fundamentals;Programming;Research method;Responsible disclosure;Niche mastery|oscp|Root-cause study of public advisories|Blog and talks|Vulnerability Research
+Vulnerability Researcher|Vulnerability Research,Exploit Development,Software Binary Analysis|C/C++, Assembly, Python|Fuzzers, Ghidra, GDB|C and OS internals;Bug classes;Fuzzing;Root cause and mitigation;Coordinated disclosure|oscp|Fuzz own parser and fix findings|Advisory-style writeups|Product Security
+Security Consultant|Cybersecurity Consulting,Security Auditing,Cyber Risk Management,Security Configuration Assessment|Basic scripting|Assessment frameworks|Broad fundamentals;One technical depth;Assessment method;Client communication;Advisory lead|secplus,cissp,cism|Mock assessment and roadmap|Executive summaries|Security Architect`;
+
+const GLOSSARY=`ACL|Access Control List|Kaun kya kar sakta hai uski list|Party ki guest list|Access Control
+API|Application Programming Interface|Software ke aapas me baat karne ka tareeka|Restaurant ka waiter|API Security
+APT|Advanced Persistent Threat|Lambe samay tak tika rehne wala skilled attacker|Mahino se nazar rakhne wala chor|Threat Intelligence
+Asset||Jo cheez bachani hai|Ghar ka saamaan|Risk Management Fundamentals
+Attack Surface||Jitni jagah se hamla ho sakta hai|Ghar ke saare darwaze khidkiyan|Attack Surface Management
+Authentication|AuthN|Pehchaan verify karna|ID card dikhana|Authentication Security
+Authorization|AuthZ|Permission tay karna|Ticket wali seat|Authorization Security
+Backdoor||Chhupa raasta jo normal check bypass kare|Peeche ka gupt darwaza|Malware Analysis
+Backup||Data ki alag copy|Spare chaabi|Disaster Recovery
+Botnet||Infected devices ka remote-controlled jhund|Zombie fauj|Network Security
+Brute Force||Baar baar guess karke login ki koshish|Har chaabi try karna|Authentication Security
+Certificate||Public key aur pehchaan ka signed saboot|Passport|Public Key Infrastructure
+CIA|Confidentiality, Integrity, Availability|Security ke teen goals|Secret, sahi, available|CIA Triad
+Cipher||Encryption algorithm|Gupt bhasha ka niyam|Cryptography
+CSRF|Cross-Site Request Forgery|Logged-in browser se anchaahi request karwana|Aapke naam se farzi form bhejna|Web Application Security
+CVE|Common Vulnerabilities and Exposures|Public vulnerability ka unique ID|Bimari ka code number|Vulnerability Assessment
+CVSS|Common Vulnerability Scoring System|Vulnerability severity score|Bhookamp ka scale|Vulnerability Assessment
+DDoS|Distributed Denial of Service|Bahut saari requests se service rokna|Dukaan ke gate par bheed|Network Security
+DHCP|Dynamic Host Configuration Protocol|Devices ko IP address dena|Reception room number deta hai|DHCP Security
+DMZ|Demilitarized Zone|Public services ka alag network|Ghar ka drawing room|Network Segmentation
+DNS|Domain Name System|Naam ko IP me badalna|Phonebook|DNS Security
+EDR|Endpoint Detection and Response|Device par detection aur response|Har ghar ka guard|Endpoint Detection and Response
+Encryption||Data ko key ke bina na padhne layak banana|Taale wala dabba|Data Encryption
+Exploit||Weakness ka fayda uthane ka tareeka|Tooti khidki se ghusna|Exploit Development
+False Positive||Galat alarm|Billi se burglar alarm bajna|Security Alert Triage
+Firewall||Network traffic filter|Gate ka guard|Firewall Engineering
+Hardening||Faltu cheezein band karke majboot karna|Extra darwaze band|Endpoint Hardening
+Hashing||Data ka one-way fingerprint|Ungli ka nishaan|Hash Functions
+Honeypot||Nakli target jo attacker ko pakde|Chuhedaani|Threat Detection
+HTTP|Hypertext Transfer Protocol|Web ki baat-cheet ka protocol|Postcard|Web Application Security
+HTTPS|HTTP over TLS|Encrypted HTTP|Sealed lifafa|TLS and Transport Security
+IDS|Intrusion Detection System|Ghuspaith ka alarm|Smoke detector|IDS and IPS
+IPS|Intrusion Prevention System|Detect karke block karna|Automatic sprinkler|IDS and IPS
+IOC|Indicator of Compromise|Compromise ka suraag|Pair ke nishaan|Threat Artifact Analysis
+IP Address|Internet Protocol address|Network par device ka pata|Ghar ka address|TCP/IP Security
+JSON|JavaScript Object Notation|Data likhne ka format|Bhara hua form|API Security
+JWT|JSON Web Token|Signed claims wala token|Mela wristband|Session Management Security
+Kernel||OS ka core jo hardware control kare|Engine|Linux Security
+Lateral Movement||Ek system se doosre tak badhna|Ek kamre se agle me|Threat Hunting
+Least Privilege||Sirf zaroorat bhar access|Sirf apne kamre ki chaabi|Security Principles
+Log||Events ka record|Visitor register|Log Analysis
+MAC Address|Media Access Control address|Network card ka hardware identifier|Chassis number|Network Security
+Malware||Nuksaan karne wala software|Computer ka virus ya chor|Malware Analysis
+MFA|Multi-Factor Authentication|Do ya zyada proof|Card + PIN|Multi-Factor Authentication
+Packet||Network data ka chhota tukda|Parcel|Packet Analysis
+Patch||Software fix|Chhat ki marammat|Patch Management
+Payload||Message ya attack ka asli kaam wala hissa|Parcel ke andar ka saamaan|Packet Analysis
+Phishing||Dhoke se jaankari ya click lena|Nakli bank call|Anti-Phishing Defense
+Port||Device par service ka number|Building ka flat number|TCP/IP Security
+Privilege Escalation||Allowed se zyada rights pa lena|Visitor ka manager ban jaana|Linux Security
+Ransomware||Data lock karke paise maangne wala malware|Saamaan band karke firauti|Incident Response
+Risk||Nuksaan ki sambhavna aur asar|Barish me bina chhata|Cyber Risk Management
+Rootkit||Gehraai me chhupne wala malicious software|Deewar ke andar chhupa jasoos|Memory Forensics
+Salt||Password hash se pehle joda random data|Har dish me alag masala|Hash Functions
+Sandbox||Isolated test jagah|Bachchon ka sandpit|Dynamic Malware Analysis
+SIEM|Security Information and Event Management|Logs collect aur correlate|CCTV control room|SIEM Engineering
+SOC|Security Operations Center|Security monitoring team|Police control room|Security Operations Center
+SQL|Structured Query Language|Database se baat karne ki bhasha|Librarian se request|Database Security
+SSH|Secure Shell|Encrypted remote login|Secure remote chaabi|Linux Security
+Subnet||Network ka chhota hissa|Colony ka block|Network Architecture
+TCP|Transmission Control Protocol|Reliable, ordered delivery|Registered post|TCP/IP Security
+Threat||Nuksaan ka sambhavit kaaran|Ilaake me chor|Threat, Vulnerability and Risk
+TLS|Transport Layer Security|Raaste me encryption|Armoured courier|TLS and Transport Security
+Token||Access ka digital pass|Coat-check parchi|OAuth 2.0
+UDP|User Datagram Protocol|Bina guarantee wali tez delivery|Loudspeaker announcement|TCP/IP Security
+VLAN|Virtual LAN|Logical alag network|Ek building me alag floors|Routing and Switching Security
+VPN|Virtual Private Network|Encrypted tunnel|Private surang|VPN Security
+Vulnerability||Kamzori|Tooti khidki|Vulnerability Assessment
+WAF|Web Application Firewall|Web requests filter|Website ka guard|Firewall Engineering
+XSS|Cross-Site Scripting|Website me anchaaha script browser me chalna|Notice board par farzi instruction|Web Application Security
+Zero Day||Jis flaw ka patch abhi nahi|Taale ki unknown kami|Vulnerability Research
+Zero Trust||Har access verify karo|Har darwaze par ID|Zero Trust Security`;
+
+/* knowledge-map chains (domain names or foundation nodes) */
+const CHAINS=[
+['Networking','Network Security','Firewall Engineering','Security Operations Center','Threat Detection','Detection Engineering'],
+['Programming','Secure Software Development','Application Security','Web Application Penetration Testing','Product Security'],
+['Linux','Linux Security','Digital Forensics','Incident Response','Threat Hunting'],
+['Networking','TCP/IP Security','Packet Analysis','Network Forensics','Incident Response'],
+['Programming','Assembly Language Fundamentals','Reverse Engineering','Malware Analysis','Threat Intelligence'],
+['Networking','Cloud Security','Cloud Identity Security','Identity and Access Management','Zero Trust Security'],
+['Introduction to Cybersecurity','CIA Triad','Risk Management Fundamentals','Governance, Risk and Compliance','ISO 27001'],
+['Introduction to Cybersecurity','Networking'],['Introduction to Cybersecurity','Programming'],['Introduction to Cybersecurity','Linux'],
+['Application Security','DevSecOps','Software Supply Chain Security','Container Security','Kubernetes Security'],
+['Cryptography','TLS and Transport Security','Public Key Infrastructure','Post-Quantum Cryptography'],
+['Network Security','Penetration Testing','Red Team Operations','Purple Team Operations','Detection Engineering'],
+['Programming','AI Security','LLM Security','Prompt Injection Defense'],
+['Networking','IoT Security','Operational Technology Security','SCADA Security'],
+['Identity and Access Management','Active Directory Security','Identity Threat Detection and Response','Threat Detection']];
+const FOUNDATIONS={Networking:'Devices kaise judte aur baat karte hain: IP, ports, protocols.',Programming:'Computer ko instructions dena: variables, logic, functions.',Linux:'Servers par sabse aam OS: shell, files, permissions.'};
+</script>
+<script>'use strict';
+/* ---------- data ---------- */
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LEVEL={B:'Beginner',I:'Intermediate',A:'Advanced'};
+const cats=Object.fromEntries(CATS.map(c=>[c.k,c]));
+const D=[],byId={},byName={};
+{let k;for(const line of CATALOGUE.split('\n')){if(!line.trim())continue;if(line[0]==='#'){k=line[1];continue}
+ const [name,abbr,l,analogy,tasks,subs,project]=line.split('~');if(!project){console.warn('Bad line',line);continue}
+ const d={id:slug(name),name,abbr,k,level:LEVEL[l],analogy,tasks:tasks.split(';'),subs:subs.split(','),project,cats:[k]};D.push(d);byId[d.id]=d;byName[name.toLowerCase()]=d}}
+/* shared names listed under two categories + short forms: one record, no duplicate pages */
+const ALIAS={'network detection and response':['D'],'incident response':['G'],'mobile application security':['L']};
+for(const [n,extra] of Object.entries(ALIAS))if(byName[n])byName[n].cats.push(...extra.filter(x=>x!==byName[n].k));
+const SHORT={'soar':'security-orchestration-automation-and-response','secure sdlc':'secure-software-development-life-cycle','cloud-native application protection':'cloud-native-application-protection-platform','identity threat detection':'identity-threat-detection-and-response','product security incident response':'product-security-incident-response-team'};
+for(const [n,id] of Object.entries(SHORT))if(byId[id])byName[n]=byId[id];
+const find=n=>byName[n.toLowerCase()];
+const dlink=(n,cls='lk')=>{const d=find(n);return d?`<a class="${cls}" href="#/d/${d.id}">${esc(n)}</a>`:esc(n)};
+const careers=CAREERS.split('\n').map(l=>{const [name,doms,prog,tech,stages,certs,project,portfolio,next]=l.split('|');return{id:slug(name),name,doms:doms.replace('Governance, Risk','Governance~ Risk').split(',').map(x=>x.replace('~',',')),prog,tech,stages:stages.split(';'),certs:certs.split(','),project,portfolio,next:next.split(', ')}});
+const gloss=GLOSSARY.split('\n').map(l=>{const [term,full,def,like,dom]=l.split('|');return{term,full,def,like,dom}}).sort((a,b)=>a.term.localeCompare(b.term));
+const inCat=k=>D.filter(d=>d.cats.includes(k));
+const certIdsOf=d=>cats[d.k].certs.filter(c=>CERTS[c]);
+const toolsOf=d=>cats[d.k].tools.filter(t=>TOOLS[t]);
+const hay=new Map(D.map(d=>[d.id,[d.name,d.abbr,d.subs.join(' '),d.tasks.join(' '),toolsOf(d).map(t=>TOOLS[t][0]).join(' '),certIdsOf(d).map(c=>CERTS[c][0]).join(' ')].join(' ').toLowerCase()]));
+
+/* ---------- storage ---------- */
+const KEY='ep-universe-v1';
+let S={seen:[],done:[],marks:[],recent:[],quiz:{},notes:{},days:[],stages:[]};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const toggle=(arr,v)=>{const i=arr.indexOf(v);i<0?arr.push(v):arr.splice(i,1);save();return i<0};
+const day=t=>{const x=new Date(t);return`${x.getFullYear()}-${x.getMonth()+1}-${x.getDate()}`};
+if(!S.days.includes(day(Date.now()))){S.days.push(day(Date.now()));save()}
+const streak=()=>{let n=0,t=new Date();while(S.days.includes(day(t))){n++;t.setDate(t.getDate()-1)}return n};
+
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const app=$('#app'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let cleanup=[];
+const head=(k,h,p)=>`<span class="kicker">${k}</span><h2>${h}</h2>${p?`<p style="max-width:720px;margin-top:12px">${p}</p>`:''}`;
+const card=d=>`<a class="card" href="#/d/${d.id}"><span class="row"><span class="tag">${esc(cats[d.k].short)}</span><span class="tag">${d.level}</span>${S.done.includes(d.id)?'<span class="tag ok">Completed</span>':''}${S.marks.includes(d.id)?'<span class="tag">★ Saved</span>':''}</span><h3>${esc(d.name)}</h3><p>${esc(d.analogy)}</p><small>${d.subs.map(esc).join(' · ')}</small></a>`;
+
+/* ---------- 3D globe: Three.js, with a 2D canvas fallback ---------- */
+const HUBS=['network-security','penetration-testing','security-operations-center','cloud-security','application-security','digital-forensics','malware-analysis','identity-and-access-management','cryptography','iot-security','ai-security','governance-risk-and-compliance','incident-response','threat-intelligence','web-application-security','reverse-engineering','zero-trust-security','android-security','operational-technology-security','devsecops','threat-hunting','red-team-operations'];
+function globe(box){
+ const nodes=HUBS.map(i=>byId[i]).filter(Boolean);
+ const fib=(i,n,r)=>{const y=1-2*(i+.5)/n,a=i*2.39996,s=Math.sqrt(1-y*y);return[Math.cos(a)*s*r,y*r,Math.sin(a)*s*r]};
+ const pts=nodes.map((_,i)=>fib(i,nodes.length,1)),shell=Array.from({length:260},(_,i)=>fib(i,260,.985));
+ const edges=[];pts.forEach((p,i)=>pts.map((q,j)=>[j,Math.hypot(p[0]-q[0],p[1]-q[1],p[2]-q[2])]).sort((a,b)=>a[1]-b[1]).slice(1,4).forEach(([j])=>edges.push([i,j])));
+ const tip=document.createElement('div');tip.id='tip';tip.hidden=true;
+ let rx=.25,ry=0,mx=0,my=0,drag=null,hover=-1,raf,visible=true,screen=[],W=0,H=0,moved=0;
+ const cv=document.createElement('canvas');cv.setAttribute('aria-label','Rotating globe of cybersecurity domains');cv.setAttribute('role','img');box.append(cv,tip);
+ let R3=null,ctx=null;
+ if(window.THREE){try{
+  const T=THREE,ren=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true});ren.setPixelRatio(Math.min(devicePixelRatio,2));
+  const scene=new T.Scene(),cam=new T.PerspectiveCamera(38,1,.1,30),g=new T.Group();scene.add(g);
+  const V=p=>new T.Vector3(...p),geo=a=>new T.BufferGeometry().setFromPoints(a.map(V));
+  g.add(new T.Mesh(new T.SphereGeometry(.94,48,48),new T.MeshBasicMaterial({color:0x061018,transparent:true,opacity:.9})));
+  g.add(new T.LineSegments(new T.WireframeGeometry(new T.IcosahedronGeometry(.965,3)),new T.LineBasicMaterial({color:0x1d4f66,transparent:true,opacity:.45})));
+  g.add(new T.Points(geo(shell),new T.PointsMaterial({color:0x6fb8d0,size:.012})));
+  const arcs=edges.map(([i,j])=>{const a=V(pts[i]),b=V(pts[j]),m=a.clone().add(b).normalize().multiplyScalar(1.22);return new T.QuadraticBezierCurve3(a,m,b)});
+  arcs.forEach(c=>g.add(new T.Line(new T.BufferGeometry().setFromPoints(c.getPoints(30)),new T.LineBasicMaterial({color:0x2a8fa8,transparent:true,opacity:.55}))));
+  const dotG=new T.SphereGeometry(.026,16,16),dots=pts.map((p,i)=>{const m=new T.Mesh(dotG,new T.MeshBasicMaterial({color:i%4?0x3ee6ff:0x9a8cff}));m.position.copy(V(p));g.add(m);return m});
+  const pulses=arcs.filter((_,i)=>i%4===0).map((c,i)=>{const m=new T.Mesh(new T.SphereGeometry(.011,8,8),new T.MeshBasicMaterial({color:0xffffff}));g.add(m);return{m,c,o:i*.137}});
+  const rings=[1.34,1.52].map((r,i)=>{const m=new T.Mesh(new T.TorusGeometry(r,.0022,6,160),new T.MeshBasicMaterial({color:i?0x6a5fc0:0x2a8fa8,transparent:true,opacity:.6}));m.rotation.set(1.25+i*.3,i*.5,0);scene.add(m);return m});
+  const dust=new T.Points(geo(Array.from({length:380},(_,i)=>fib(i,380,1.7+((i*73)%100)/90))),new T.PointsMaterial({color:0x7d93a8,size:.01,transparent:true,opacity:.7}));scene.add(dust);
+  const sym=(draw,i)=>{const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d');x.strokeStyle='#bff6ff';x.lineWidth=3;draw(x);const s=new T.Sprite(new T.SpriteMaterial({map:new T.CanvasTexture(c),transparent:true,opacity:.8}));s.scale.set(.13,.13,1);scene.add(s);return{s,i}};
+  const syms=[x=>{x.strokeRect(16,28,32,24);x.beginPath();x.arc(32,28,11,Math.PI,0);x.stroke()},x=>{x.beginPath();x.moveTo(32,8);x.lineTo(52,17);x.quadraticCurveTo(50,46,32,57);x.quadraticCurveTo(14,46,12,17);x.closePath();x.stroke()},x=>{x.beginPath();x.arc(22,32,10,0,7);x.moveTo(32,32);x.lineTo(54,32);x.moveTo(46,32);x.lineTo(46,42);x.stroke()}].map(sym);
+  R3={size(){ren.setSize(W,H,false);cam.aspect=W/H;cam.position.z=Math.max(4.5,4.5/Math.min(1,W/H));cam.updateProjectionMatrix()},
+   draw(t){g.rotation.set(rx,ry,0);cam.position.x+=(mx*.35-cam.position.x)*.04;cam.position.y+=(-my*.25-cam.position.y)*.04;cam.lookAt(0,0,0);
+    pulses.forEach(p=>p.c.getPoint((t*.00016+p.o)%1,p.m.position));rings.forEach((r,i)=>r.rotation.z=t*.00007*(i?-1:1));dust.rotation.y=t*.00002;
+    syms.forEach(({s,i})=>{const a=t*.00012+i*2.09;s.position.set(Math.cos(a)*1.46,Math.sin(a*1.4)*.7,Math.sin(a)*1.46)});
+    dots.forEach((d,i)=>d.scale.setScalar(i===hover?2.1:1));g.updateMatrixWorld();
+    screen=dots.map(d=>{const w=d.getWorldPosition(new T.Vector3()),front=w.z>0,p=w.project(cam);return[(p.x+1)/2*W,(1-p.y)/2*H,front]});ren.render(scene,cam)},
+   end(){scene.traverse(o=>{o.geometry&&o.geometry.dispose();o.material&&o.material.dispose()});ren.dispose();ren.forceContextLoss()}};
+ }catch(e){console.warn('WebGL unavailable, using 2D globe');R3=null}}
+ if(!R3){const c2=cv.cloneNode();cv.replaceWith(c2);return start(c2,true)}
+ return start(cv,false);
+ function start(cv,flat){
+  if(flat)ctx=cv.getContext('2d');
+  const size=()=>{W=box.clientWidth;H=box.clientHeight;if(R3)R3.size();else{const r=Math.min(devicePixelRatio,2);cv.width=W*r;cv.height=H*r;ctx.setTransform(r,0,0,r,0,0)}};
+  const draw2d=()=>{const r=Math.min(W,H)*.38,P=p=>{const x=p[0]*Math.cos(ry)+p[2]*Math.sin(ry),z=-p[0]*Math.sin(ry)+p[2]*Math.cos(ry),y=p[1]*Math.cos(rx)-z*Math.sin(rx),z2=p[1]*Math.sin(rx)+z*Math.cos(rx);return[W/2+x*r,H/2-y*r,z2>0]};
+   ctx.clearRect(0,0,W,H);shell.forEach(p=>{const [x,y,f]=P(p);ctx.fillStyle=f?'#6fb8d099':'#6fb8d022';ctx.fillRect(x,y,1.6,1.6)});screen=pts.map(P);
+   edges.forEach(([i,j])=>{ctx.strokeStyle=screen[i][2]&&screen[j][2]?'#2a8fa8aa':'#2a8fa822';ctx.beginPath();ctx.moveTo(screen[i][0],screen[i][1]);ctx.lineTo(screen[j][0],screen[j][1]);ctx.stroke()});
+   screen.forEach(([x,y,f],i)=>{ctx.fillStyle=f?'#3ee6ff':'#3ee6ff44';ctx.beginPath();ctx.arc(x,y,i===hover?8:4,0,7);ctx.fill()})};
+  const frame=t=>{if(!drag&&hover<0&&!reduce)ry+=.0016;R3?R3.draw(t):draw2d();if(hover>=0&&screen[hover]){tip.style.left=screen[hover][0]+'px';tip.style.top=screen[hover][1]+'px'}};
+  const loop=t=>{raf=requestAnimationFrame(loop);if(visible&&!document.hidden)frame(t)};
+  const pick=e=>{const b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;let best=-1,m=24;screen.forEach(([sx,sy,f],i)=>{const d=Math.hypot(sx-x,sy-y);if(f&&d<m){m=d;best=i}});mx=x/W*2-1;my=y/H*2-1;return best};
+  cv.onpointerdown=e=>{drag=[e.clientX,e.clientY];moved=0;hover=pick(e)};
+  cv.onpointermove=e=>{const p=pick(e);if(drag){const dx=e.clientX-drag[0],dy=e.clientY-drag[1];moved+=Math.abs(dx)+Math.abs(dy);ry+=dx*.006;rx=Math.max(-1,Math.min(1,rx+dy*.004));drag=[e.clientX,e.clientY]}hover=p;tip.hidden=p<0;if(p>=0)tip.textContent=nodes[p].name;cv.style.cursor=p<0?'grab':'pointer';if(reduce)frame(0)};
+  cv.onpointerup=e=>{drag=null;const p=pick(e);if(p>=0&&moved<8)location.hash='#/d/'+nodes[p].id};
+  cv.onpointerleave=cv.onpointercancel=()=>{drag=null;hover=-1;tip.hidden=true;mx=my=0};
+  const ro=new ResizeObserver(()=>{size();frame(0)});ro.observe(box);const io=new IntersectionObserver(e=>visible=e[0].isIntersecting);io.observe(box);
+  size();frame(0);if(!reduce)loop(0);
+  box.insertAdjacentHTML('beforeend',`<span class="globeNote">${flat?'2D mode · ':''}drag to rotate · click a node</span>`);
+  cleanup.push(()=>{cancelAnimationFrame(raf);ro.disconnect();io.disconnect();R3&&R3.end()});
+ }
+}
+
+/* ---------- pages ---------- */
+const LAYERS=[['People','Sabse pehli parat insaan hai. Awareness, ethics aur phishing se bachav.',['Security Awareness','Anti-Phishing Defense','Insider Threat Management']],
+['Identity','Kaun andar aa raha hai aur kya kar sakta hai.',['Identity and Access Management','Multi-Factor Authentication','Zero Trust Security']],
+['Application','Wo software jise log roz use karte hain: websites, apps, APIs.',['Application Security','API Security','Threat Modeling']],
+['Data','Asli khazana. Encryption, classification aur privacy.',['Cryptography','Data Loss Prevention','Privacy Engineering']],
+['Endpoint','Laptop, phone aur server jahan kaam hota hai.',['Endpoint Security','Endpoint Detection and Response','Patch Management']],
+['Network','Wo raaste jinse sab kuch judta hai.',['Network Security','Network Segmentation','Network Detection and Response']]];
+const P={};
+P.home=()=>{const st=[[D.length,'Documented domains'],[CATS.length,'Categories'],[careers.length,'Career pathways'],[Object.keys(CERTS).length,'Credentials listed']];
+ const tk=HUBS.map(i=>byId[i]&&esc(byId[i].name)).filter(Boolean).join('<i>/</i>')+'<i>/</i>';
+ app.innerHTML=`<section class="hero"><div><span class="kicker">Explore every domain · Understand every layer</span><h1>ETHICAL PAREEK<span>CYBER SECURITY UNIVERSE</span></h1><p class="lead">One Universe. Every Cybersecurity Domain. Endless Learning.</p><p>Build your cybersecurity future, bilkul zero se, aasaan Hinglish me.</p><div class="row"><a class="btn pri" href="#/explore">EXPLORE ALL DOMAINS</a><a class="btn" href="#/roadmap">START LEARNING</a><a class="btn" href="#/careers">EXPLORE CAREER PATHS</a></div></div><div id="globe"></div></section>
+ <div class="stats">${st.map(([n,l])=>`<div><b data-count="${n}">${n}</b><span>${l}</span></div>`).join('')}</div>
+ <div class="ticker" aria-hidden="true"><div>${tk}${tk}</div></div>
+ <section class="wrap">${head('Layers of security','Ek system, chhe parat','Scroll karo. Har parat par alag team aur alag domains kaam karte hain.')}
+ <div class="story"><div class="stage" aria-hidden="true"><div class="stack">${LAYERS.map((l,i)=>`<div class="layer" style="--i:${5-i}">${l[0]}</div>`).join('')}</div></div><div>${LAYERS.map(([n,t,ds],i)=>`<article class="step" data-i="${i}"><span class="kicker">Layer 0${i+1}</span><h2>${n}</h2><p>${t}</p><div class="row">${ds.map(x=>dlink(x,'')).join('')}</div></article>`).join('')}</div></div></section>
+ <section class="wrap">${head('The universe index','15 knowledge categories','Yeh ek bada, expandable map hai. Cybersecurity ki har nayi specialization iske baad bhi aa sakti hai.')}<div class="catlist" style="margin-top:30px">${CATS.map(c=>`<a class="rv" href="#/explore?c=${c.k}"><em>CAT ${c.k}</em><h3>${c.name}</h3><p>${inCat(c.k).slice(0,4).map(d=>esc(d.name)).join(', ')}…</p><span class="tag">${inCat(c.k).length}</span></a>`).join('')}</div></section>`;
+ globe($('#globe'));
+ const layers=$$('.layer'),steps=$$('.step');
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=+e.target.dataset.i;steps.forEach((s,j)=>s.classList.toggle('on',i===j));layers.forEach((s,j)=>s.classList.toggle('on',i===j))}}),{rootMargin:'-50% 0px -45% 0px'});steps.forEach(s=>io.observe(s));steps[0].classList.add('on');layers[0].classList.add('on');cleanup.push(()=>io.disconnect());
+ if(!reduce)$$('[data-count]').forEach(el=>{const n=+el.dataset.count,t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/1100);el.textContent=Math.round(n*(1-(1-p)**3));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+};
+
+const F={q:'',c:'',l:'',o:'',s:'',v:''};
+P.explore=(_,qs)=>{if(qs.has('c'))F.c=qs.get('c');
+ const opt=(id,label,list)=>`<select id="${id}" aria-label="${label}"><option value="">${label}</option>${list.map(([v,t])=>`<option value="${v}"${F[id[1]]===v?' selected':''}>${t}</option>`).join('')}</select>`;
+ app.innerHTML=`<div class="wrap">${head('Domain explorer','Apna field dhoondho','Name, abbreviation, subdomain, tool ya certification se search karo. Tool aur certification category-track level par match hote hain.')}
+ <div class="filters"><input id="fq" type="search" placeholder="e.g. SOC, Kerberos, Burp, CISSP" value="${esc(F.q)}" aria-label="Search domains">
+ ${opt('fc','All categories',CATS.map(c=>[c.k,c.name]))}${opt('fl','All levels',Object.values(LEVEL).map(x=>[x,x]))}${opt('fo','All orientations',[['Offensive','Offensive'],['Defensive','Defensive'],['Governance','Governance']])}
+ ${opt('fv','All domains',[['recent','Recently viewed'],['marks','Bookmarked'],['done','Completed']])}${opt('fs','Catalogue order',[['az','A to Z']])}<button class="ghost" id="reset">Reset</button></div><p class="mono" id="count" aria-live="polite"></p><div class="grid" id="grid"></div></div>`;
+ const run=()=>{const words=F.q.toLowerCase().split(/\s+/).filter(Boolean);
+  let list=D.filter(d=>(!F.c||d.cats.includes(F.c))&&(!F.l||d.level===F.l)&&(!F.o||cats[d.k].o.includes(F.o))&&(!F.v||S[F.v].includes(d.id))&&words.every(w=>hay.get(d.id).includes(w)));
+  if(F.v==='recent')list.sort((a,b)=>S.recent.indexOf(a.id)-S.recent.indexOf(b.id));
+  if(F.s==='az')list.sort((a,b)=>a.name.localeCompare(b.name));
+  else if(words.length)list.sort((a,b)=>b.name.toLowerCase().includes(words[0])-a.name.toLowerCase().includes(words[0]));
+  $('#count').textContent=`${list.length} domains`;$('#grid').innerHTML=list.map(card).join('')||'<p>Kuch nahi mila. Filter reset karke dekho.</p>'};
+ $('#fq').oninput=e=>{F.q=e.target.value;run()};['c','l','o','v','s'].forEach(k=>$('#f'+k).onchange=e=>{F[k]=e.target.value;run()});
+ $('#reset').onclick=()=>{Object.keys(F).forEach(k=>F[k]='');history.replaceState(null,'','#/explore');route()};run();
+};
+
+const shuffle=(a,seed)=>a.map((x,i)=>[((i+1)*(seed+7)*2654435761>>>0)%1000,x]).sort((p,q)=>p[0]-q[0]).map(p=>p[1]);
+function quizFor(d){const n=D.indexOf(d),far=D.filter(x=>x.k!==d.k),pick=i=>far[(n*13+i*41)%far.length],c=cats[d.k].quiz;
+ return[[`${d.name} me inme se kaunsa kaam core hai?`,d.tasks[0],[pick(1).tasks[0],pick(2).tasks[1]],`${d.name} me professionals: ${d.tasks.join(', ')}.`],
+ [`Kaunsa topic ${d.name} se juda hai?`,d.subs[0],[pick(3).subs[0],pick(4).subs[0]],`Is domain ke topics: ${d.subs.join(', ')}.`],
+ [c[0],c[1],[c[2],c[3]],c[4]]].map(([q,right,wrong,why],i)=>({q,right,why,opts:shuffle([right,...wrong],n+i)}))}
+const edges=[];CHAINS.forEach(ch=>ch.slice(1).forEach((b,i)=>{if(!edges.some(e=>e[0]===ch[i]&&e[1]===b))edges.push([ch[i],b])}));
+const before=n=>edges.filter(e=>e[1]===n).map(e=>e[0]),after=n=>edges.filter(e=>e[0]===n).map(e=>e[1]);
+
+P.d=id=>{const d=byId[id];if(!d)return P.nf();const c=cats[d.k],list=inCat(d.k),i=list.indexOf(d);
+ S.recent=[d.id,...S.recent.filter(x=>x!==d.id)].slice(0,12);if(!S.seen.includes(d.id))S.seen.push(d.id);save();
+ const nexts=[...new Set([...after(d.name),list[i+1]?.name,list[i+2]?.name].filter(Boolean))].slice(0,4);
+ const related=list.filter(x=>x!==d).sort((a,b)=>Math.abs(list.indexOf(a)-i)-Math.abs(list.indexOf(b)-i)).slice(0,8);
+ const shared=`<span class="shared">CATEGORY TRACK — ${esc(c.name)} ke sabhi domains ke liye common guidance</span>`;
+ const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+ const terms=gloss.filter(g=>{const t=(d.name+' '+d.analogy+' '+d.tasks.join(' ')+' '+d.subs.join(' ')+' '+c.pre.join(' ')).toLowerCase();return g.dom===d.name||new RegExp('\\b'+g.term.toLowerCase().replace(/[^a-z0-9 ]/g,'.')+'\\b').test(t)}).slice(0,10);
+ const certGroups=['Beginner','Intermediate','Advanced','Specialist','Vendor-specific'].map(g=>{const l=certIdsOf(d).filter(x=>CERTS[x][2]===g);return l.length?`<h3 style="margin-top:20px">${g}</h3>${l.map(certHTML).join('')}`:''}).join('');
+ const roles=careers.filter(r=>c.roles.includes(r.name)||r.doms.includes(d.name));
+ const quiz=quizFor(d);
+ const secs=[
+ ['What is it?',`<p class="analogy">${esc(d.analogy)}.</p><p><b>${esc(d.name)}</b> (${esc(d.abbr)}) ko simple language me samjho: yeh ${esc(c.name)} ka ek ${d.level.toLowerCase()}-level area hai. Iska roz ka kaam hai ${d.tasks.map(t=>'“'+esc(t)+'”').join(', ')}.</p><p>Note: upar wali analogy samajhne ke liye simplification hai, technical definition nahi.</p>`],
+ ['What actually happens',`<h3>Professionals daily kya karte hain</h3>${ul(d.tasks.map(esc))}<h3>Kin cheezon ke saath kaam hota hai</h3><p>${d.subs.map(esc).join(', ')}.</p><h3>Organisation ko kyun chahiye</h3><p>${esc(c.use)}</p>`],
+ ['How it works',`<div class="flow">${[['Samjho','Scope, assets aur permission clear karo: '+d.subs[0]+' se shuruaat.'],...d.tasks.map((t,j)=>['Step '+(j+1),t]),['Report aur improve','Findings likho, owner ko do, fix verify karo.']].map(([a,b])=>`<div><b>${esc(a)}</b><p>${esc(b)}</p></div>`).join('')}</div>`],
+ ['Fundamentals and glossary',`<h3>Pehle yeh seekho</h3>${ul(c.pre.map(esc))}${before(d.name).length?`<p>Map ke hisaab se pehle: ${before(d.name).map(x=>dlink(x)).join(', ')}</p>`:''}${terms.map(g=>`<details><summary>${esc(g.term)}${g.full?' — '+esc(g.full):''}</summary><p>${esc(g.def)}. Analogy: ${esc(g.like)}.</p></details>`).join('')}<p><a href="#/glossary">Poori glossary kholo</a></p>`],
+ ['Subdomains and specializations',`${d.subs.map(s=>{const x=find(s);const g=gloss.find(y=>y.term.toLowerCase()===s.toLowerCase());return`<details><summary>${esc(s)}</summary><p>${x&&x!==d?esc(x.analogy)+'. '+dlink(s):g?esc(g.def):`${esc(d.name)} ke andar ka focus topic. Isse apne practice project me cover karo: ${esc(d.project)}.`}</p></details>`}).join('')}<h3 style="margin-top:22px">Related domains</h3><div class="row">${related.map(x=>`<a class="chip" href="#/d/${x.id}">${esc(x.name)}</a>`).join('')}</div>`],
+ ['Technologies and tools',`${shared}<div class="tw"><table><tr><th>Tool</th><th>Kya karta hai</th><th>Kyun use hota hai</th><th>Seekho</th></tr>${toolsOf(d).map(t=>{const x=TOOLS[t];return`<tr><td><b>${x[0]}</b></td><td>${x[1]}</td><td>${x[2]}</td><td><a href="${x[3]}" target="_blank" rel="noopener">Official docs</a></td></tr>`}).join('')}</table></div><p>Sirf tool chalana aana professional nahi banata. Concept pehle.</p>`],
+ ['Skills required',`${shared}<div class="tw"><table><tr><th>Skill</th><th>Importance</th><th>Is domain me</th></tr>${[['Technical','Essential',d.subs.join(', ')],['Networking',['B','C','D','F','K'].includes(d.k)?'Essential':'Important',c.pre[0]],['Operating systems',['C','D','G','H','L'].includes(d.k)?'Essential':'Important','Windows aur Linux ke users, files, processes, logs'],['Programming',['E','H','N'].includes(d.k)?'Essential':d.k==='M'?'Helpful':'Important',c.code],['Analytical','Essential',c.think],['Communication','Essential','Risk ko non-technical logon ko samjhana'],['Documentation','Essential','Steps, evidence aur decisions saaf likhna']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${esc(r[2])}</td></tr>`).join('')}</table></div>`],
+ ['How to become a professional',`<div class="road">${[['Beginner','Computer, files, accounts. Milestone: apna VM lab banana.'],['Foundation',c.pre.slice(0,2).join(', ')+'. Milestone: concepts apne shabdon me samjhana.'],['Intermediate',d.subs.join(', ')+'. Milestone: '+d.project+'.'],['Advanced',d.tasks.join(', ')+' bina step-by-step guide ke.'],['Specialization',(nexts[0]||d.name)+' me depth, portfolio aur mentoring.']].map(([a,b],j)=>`<div><small>0${j+1}</small><b>${a}</b><p style="font-size:14px">${esc(b)}</p></div>`).join('')}</div>`],
+ ['Certifications',`${shared}<p>Certification hands-on skill ka replacement nahi hai aur job ki guarantee nahi deta.</p>${certGroups}`],
+ ['Career opportunities',`${shared}${roles.map(r=>`<details><summary>${r.name}</summary><p>Domains: ${r.doms.map(x=>dlink(x)).join(', ')}. Technologies: ${esc(r.tech)}. Programming: ${esc(r.prog)}.</p><p><a class="lk" href="#/career/${r.id}">Full pathway</a></p></details>`).join('')}`],
+ ['Labs and projects',`<ul><li><b>Beginner:</b> ${esc(d.subs[0])} ko diagram aur 1-page note me samjhao.</li><li><b>Intermediate:</b> ${esc(d.project)}.</li><li><b>Advanced:</b> Is project me monitoring ya hardening jodo, ${esc(nexts[0]||'agle domain')} se connect karo, aur report likho.</li></ul><h3>Learning platforms</h3>${ul(PLATFORM_FOR[d.k].map(j=>{const p=PLATFORMS[j];return`<a class="lk" href="${p[2]}" target="_blank" rel="noopener">${p[0]}</a> — ${p[1]}`}))}<p><b>Safety rule:</b> sirf apne systems, written permission wale systems, ya training labs.</p>`],
+ ['Real-world use cases',`<ul><li>Ek team ko “${esc(d.tasks[0])}” aur “${esc(d.tasks[1])}” karna hota hai taaki ${esc(d.subs[0])} se judi problem business ko na roke.</li><li>${esc(c.use)}</li></ul>`],
+ ['Common beginner mistakes',`<ul><li>${esc(c.mistake)}</li><li>${esc(d.subs[0])} samjhe bina “${esc(d.tasks[0])}” shuru kar dena.</li><li>Practice ke notes na likhna. ${esc(d.project)} karte waqt har step likho.</li></ul>`],
+ ['What to learn next',`${ul(nexts.map(x=>`${dlink(x)} — ${esc(find(x)?.analogy||'foundation topic')}`))}<p><a class="lk" href="#/map?n=${encodeURIComponent(d.name)}">Knowledge map me dekho</a></p>${REFS[d.k]?`<h3>References</h3>${ul(REFS[d.k].map(u=>`<a class="lk" href="${u}" target="_blank" rel="noopener">${u.replace('https://','')}</a>`))}`:''}`],
+ ['Knowledge check',`<div class="quiz">${quiz.map((q,j)=>`<fieldset data-j="${j}"><legend>${j+1}. ${esc(q.q)}</legend>${q.opts.map(o=>`<button class="btn" data-o="${esc(o)}">${esc(o)}</button>`).join('')}<p aria-live="polite"></p></fieldset>`).join('')}</div>`],
+ ['Track your progress',`<div class="row"><button class="btn" data-t="done"></button><button class="btn" data-t="marks"></button></div><h3 style="margin:22px 0 10px">Meri notes</h3><textarea id="note" aria-label="My notes" placeholder="Apne shabdon me likho. Passwords ya personal data yahan mat likho.">${esc(S.notes[d.id]||'')}</textarea>`]];
+ app.innerHTML=`<header class="dhead"><div class="wrap"><span class="kicker">Cat ${d.k} · ${esc(c.name)}</span><h1>${esc(d.name)}</h1><div class="row"><span class="tag">${esc(d.abbr)}</span><span class="tag">${d.level}</span>${c.o.map(o=>`<span class="tag">${o}</span>`).join('')}</div><div class="row noprint"><button class="btn" data-t="marks"></button><button class="btn" data-t="done"></button><button class="btn" id="print">Print / PDF</button><button class="btn" id="present">Present this page</button></div></div></header>
+ <div class="wrap doc"><nav class="toc" aria-label="Sections">${secs.map((s,j)=>`<button data-go="${j}">${j+2}. ${s[0]}</button>`).join('')}</nav><div>${secs.map((s,j)=>`<section class="sec" id="s${j}"><h2><em>${String(j+2).padStart(2,'0')}</em>${s[0]}</h2>${s[1]}</section>`).join('')}
+ <div class="row" style="justify-content:space-between;margin-top:30px">${list[i-1]?`<a class="btn" href="#/d/${list[i-1].id}">← ${esc(list[i-1].name)}</a>`:'<span></span>'}${list[i+1]?`<a class="btn" href="#/d/${list[i+1].id}">${esc(list[i+1].name)} →</a>`:''}</div></div></div>`;
+ const paint=()=>$$('[data-t]').forEach(b=>{const k=b.dataset.t,on=S[k].includes(d.id);b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);b.textContent=k==='done'?(on?'✓ Completed':'Mark as completed'):(on?'★ Bookmarked':'☆ Bookmark')});paint();
+ $$('[data-t]').forEach(b=>b.onclick=()=>{toggle(S[b.dataset.t],d.id);paint()});
+ $('#print').onclick=()=>{$$('details',app).forEach(x=>x.open=true);print()};$('#present').onclick=()=>creator(true);
+ $('#note').oninput=e=>{S.notes[d.id]=e.target.value.slice(0,5000);save()};
+ const answers={};$$('.quiz fieldset').forEach(f=>f.onclick=e=>{const b=e.target.closest('button');if(!b)return;const j=+f.dataset.j,q=quiz[j],ok=b.textContent===q.right;if(j in answers)return;answers[j]=ok;
+  $$('button',f).forEach(x=>{if(x.textContent===q.right)x.classList.add('right')});if(!ok)b.classList.add('wrong');$('p',f).textContent=(ok?'Sahi. ':'Galat. ')+q.why;
+  if(Object.keys(answers).length===quiz.length){S.quiz[d.id]=[Object.values(answers).filter(Boolean).length,quiz.length];save()}});
+ const btns=$$('.toc button'),els=$$('.sec');btns.forEach(b=>b.onclick=()=>els[b.dataset.go].scrollIntoView());
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const j=els.indexOf(e.target);btns.forEach((b,x)=>b.classList.toggle('on',x===j))}}),{rootMargin:'-20% 0px -70% 0px'});els.forEach(e=>io.observe(e));cleanup.push(()=>io.disconnect());
+};
+function certHTML(id){const x=CERTS[id];return`<details><summary>${x[0]} · ${x[1]}</summary><p><b>Validates:</b> ${x[4]}<br><b>Kiske liye:</b> ${x[5]}<br><b>Prerequisite:</b> ${x[6]}<br><b>Status:</b> ${x[8]?'Looked up on '+x[8]:'Is build me re-verify nahi hua — official page par recheck karein'}<br><a class="lk" href="${x[7]}" target="_blank" rel="noopener">Official page</a></p></details>`}
+
+P.careers=()=>{app.innerHTML=`<div class="wrap">${head('Career pathway builder','Kis role tak pahunchna hai?','Yeh example pathways hain, mandatory qualification nahi.')}<div class="grid" style="margin-top:28px">${careers.map(r=>`<a class="card rv" href="#/career/${r.id}"><h3>${r.name}</h3><p>${r.doms.slice(0,3).join(' · ')}</p><small>${r.stages.length} stages</small></a>`).join('')}</div>
+ <section style="margin-top:70px">${head('Compare','Do careers side by side')}<div class="filters">${[0,1].map(i=>`<select id="cmp${i}" aria-label="Career ${i+1}">${careers.map((r,j)=>`<option value="${j}"${j===i+1?' selected':''}>${r.name}</option>`).join('')}</select>`).join('')}</div><div class="tw" id="cmp"></div></section></div>`;
+ const run=()=>{const [a,b]=[0,1].map(i=>careers[$('#cmp'+i).value]);$('#cmp').innerHTML=`<table><tr><th></th><th>${a.name}</th><th>${b.name}</th></tr>${[['Domains',r=>r.doms.join(', ')],['Programming',r=>r.prog],['Technologies',r=>r.tech],['Roadmap',r=>r.stages.join(' → ')],['Certifications',r=>r.certs.map(c=>CERTS[c][0]).join(', ')],['Project',r=>r.project],['Next',r=>r.next.join(', ')]].map(([n,f])=>`<tr><td><b>${n}</b></td><td>${esc(f(a))}</td><td>${esc(f(b))}</td></tr>`).join('')}</table>`};$('#cmp0').onchange=$('#cmp1').onchange=run;run()};
+P.career=id=>{const r=careers.find(x=>x.id===id);if(!r)return P.nf();const ds=r.doms.map(find).filter(Boolean);
+ app.innerHTML=`<header class="dhead"><div class="wrap"><span class="kicker">Career pathway</span><h1>${r.name}</h1></div></header><div class="wrap" style="max-width:1100px"><section class="sec"><h2>Roadmap</h2><div class="road">${r.stages.map((s,i)=>`<div><small>STAGE ${i+1}</small><b>${esc(s)}</b></div>`).join('')}</div></section>
+ <section class="sec"><h2>Professional kya karta hai</h2><ul>${ds.map(d=>`<li><b>${esc(d.name)}:</b> ${d.tasks.map(esc).join(', ')}</li>`).join('')}</ul></section>
+ <section class="sec"><h2>Relevant domains</h2><div class="grid">${ds.map(card).join('')}</div></section>
+ <section class="sec"><h2>Fundamentals, programming, technology</h2><ul><li><b>Fundamentals:</b> ${[...new Set(ds.flatMap(d=>cats[d.k].pre))].slice(0,7).map(esc).join(', ')}</li><li><b>Programming:</b> ${esc(r.prog)}</li><li><b>Technologies:</b> ${esc(r.tech)}</li></ul></section>
+ <section class="sec"><h2>Certifications</h2>${r.certs.map(certHTML).join('')}</section>
+ <section class="sec"><h2>Project and portfolio</h2><ul><li><b>Practical project:</b> ${esc(r.project)}</li><li><b>Portfolio:</b> ${esc(r.portfolio)}</li><li><b>Next specializations:</b> ${r.next.map(x=>dlink(x)).join(', ')}</li></ul></section><p style="margin-top:24px"><a class="btn" href="#/careers">← All careers</a></p></div>`};
+
+P.map=(_,qs)=>{const names=[...new Set(edges.flat())],depth=Object.fromEntries(names.map(n=>[n,0]));
+ for(let k=0;k<names.length;k++)edges.forEach(([a,b])=>{if(depth[b]<depth[a]+1&&depth[a]<8)depth[b]=depth[a]+1});
+ const cols=[];names.forEach(n=>(cols[depth[n]]??=[]).push(n));const CW=235,BW=205,tall=Math.max(...cols.map(c=>c.length)),H=tall*58+40,pos={};
+ cols.forEach((c,x)=>c.forEach((n,y)=>pos[n]=[20+x*CW,20+(y+(tall-c.length)/2)*58]));
+ const cut=s=>s.length>27?s.slice(0,26)+'…':s;
+ app.innerHTML=`<div class="wrap" style="max-width:1760px">${head('Knowledge map','Subjects aapas me kaise jude hain','Node par click karo. Arrows left se right learning direction dikhate hain.')}<div class="maplay"><div class="mapbox"><svg viewBox="0 0 ${cols.length*CW+10} ${H}" role="group" aria-label="Interactive knowledge graph">${edges.map(([a,b])=>{const [x,y]=pos[a],[u,v]=pos[b];return`<path class="edge" data-a="${a}" data-b="${b}" d="M${x+BW} ${y+19}C${x+BW+40} ${y+19} ${u-40} ${v+19} ${u} ${v+19}"/>`}).join('')}${names.map(n=>`<g class="node" tabindex="0" role="button" aria-label="${n}" data-n="${n}" transform="translate(${pos[n]})"><rect width="${BW}" height="38" rx="6"/><text x="12" y="24">${cut(n)}</text></g>`).join('')}</svg></div><aside class="panel" id="info" aria-live="polite"></aside></div></div>`;
+ const sel=n=>{const pre=before(n),nx=after(n),d=find(n);
+  $$('.node').forEach(g=>{const m=g.dataset.n,l=pre.includes(m)||nx.includes(m);g.classList.toggle('sel',m===n);g.classList.toggle('link',l);g.classList.toggle('off',m!==n&&!l)});
+  $$('.edge').forEach(p=>p.classList.toggle('hi',p.dataset.a===n||p.dataset.b===n));
+  const li=a=>a.length?`<ul>${a.map(x=>`<li><button class="chip" data-j="${x}">${x}</button></li>`).join('')}</ul>`:'<p>—</p>';
+  $('#info').innerHTML=`<h3>${n}</h3><p style="margin:10px 0">${esc(d?d.analogy:FOUNDATIONS[n]||'')}</p>${d?`<a class="btn pri" href="#/d/${d.id}">Open domain page</a>`:'<a class="btn" href="#/roadmap">Foundation roadmap</a>'}<h4 style="margin-top:20px">Prerequisites</h4>${li(pre)}<h4 style="margin-top:14px">Next recommended</h4>${li(nx)}`;
+  $$('[data-j]').forEach(b=>b.onclick=()=>sel(b.dataset.j))};
+ $$('.node').forEach(g=>{g.onclick=()=>sel(g.dataset.n);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();sel(g.dataset.n)}}});
+ const start=qs.get('n');sel(names.includes(start)?start:'Network Security');
+};
+
+const STAGES=[['Computer Fundamentals','How computers work,Hardware,CPU,RAM,Storage,Operating systems,Files and file systems,Processes and services,Virtualization','VM install karke uske CPU, RAM, disk settings samjhao'],
+['Networking Fundamentals','IP addresses,MAC addresses,Ports,Protocols,TCP and UDP,DNS,HTTP and HTTPS,Routing,Switching,Subnets,Firewalls','Website kholne ka poora safar draw karo'],
+['Operating Systems','Windows fundamentals,Linux fundamentals,Command line,File permissions,Users and groups,Processes,System logs,Windows administration,Linux administration','Linux aur Windows VM me users banakar permissions set karo'],
+['Programming Fundamentals','Python,Bash,PowerShell,JavaScript,SQL,HTML,CSS,Git,APIs,JSON','Log file padhne wala Python script'],
+['Security Fundamentals','Authentication,Authorization,Encryption,Hashing,Vulnerabilities,Threat modeling,Security controls,Logging,Risk assessment','Home network ka threat model'],
+['Domain Specialization','Explore domains,Compare careers,Pick one primary path,Learn its prerequisites','2 careers compare karke ek chuno'],
+['Practical Experience','Safe labs,Projects,Documentation,Portfolio','3 documented projects publish karo (sensitive data hata kar)'],
+['Professional Preparation','Resume,Technical portfolio,Interview preparation,Certifications,Communication,Professional ethics','Mock interview aur 1-page resume']];
+P.roadmap=()=>{app.innerHTML=`<div class="wrap" style="max-width:1000px">${head('Learning center','Zero se professional tak, 8 stages','Programming, Linux ya networking pehle se aana zaroori nahi.')}<div class="meter" style="margin-top:24px"><i id="m"></i></div><p class="mono" id="mt"></p><div class="flow" style="margin-top:34px">${STAGES.map(([n,t,p],i)=>`<div class="rv"><h3>Stage ${i+1} — ${n}</h3><div class="row" style="margin:12px 0">${t.split(',').map(x=>{const g=gloss.find(y=>y.term===x);return`<span class="chip" title="${g?esc(g.def):''}">${x}</span>`}).join('')}</div><p>Milestone: ${p}.</p><div class="row" style="margin-top:10px">${i===5?'<a class="btn" href="#/explore">Choose domain</a><a class="btn" href="#/careers">Careers</a>':''}${i===6?PLATFORMS.map(x=>`<a class="chip" target="_blank" rel="noopener" href="${x[2]}" title="${x[1]}">${x[0]}</a>`).join(''):''}<button class="btn" data-s="${i}"></button></div></div>`).join('')}</div></div>`;
+ const paint=()=>{$$('[data-s]').forEach(b=>{const on=S.stages.includes(+b.dataset.s);b.classList.toggle('on',on);b.textContent=on?'✓ Stage complete':'Mark stage complete'});$('#m').style.width=S.stages.length/8*100+'%';$('#mt').textContent=`${S.stages.length}/8 stages complete`};
+ $$('[data-s]').forEach(b=>b.onclick=()=>{toggle(S.stages,+b.dataset.s);paint()});paint()};
+
+P.glossary=()=>{const letters=[...new Set(gloss.map(g=>g.term[0].toUpperCase()))];
+ app.innerHTML=`<div class="wrap">${head('Glossary',`${gloss.length} terms, aasaan bhasha me`)}<div class="filters"><input id="gq" type="search" placeholder="Search term…" aria-label="Search glossary"></div><div class="row letters"><button class="chip on" data-l="">All</button>${letters.map(l=>`<button class="chip" data-l="${l}">${l}</button>`).join('')}</div><div class="grid" id="gg" style="margin-top:16px"></div></div>`;
+ let L='';const run=()=>{const q=$('#gq').value.toLowerCase();$('#gg').innerHTML=gloss.filter(g=>(!L||g.term[0].toUpperCase()===L)&&(g.term+' '+g.full+' '+g.def).toLowerCase().includes(q)).map(g=>`<div class="panel"><h3>${esc(g.term)}</h3><small>${esc(g.full)}</small><p>${esc(g.def)}.</p><p><b>Analogy:</b> ${esc(g.like)}</p><p>${dlink(g.dom)}</p></div>`).join('')||'<p>No match.</p>'};
+ $('#gq').oninput=run;$$('[data-l]').forEach(b=>b.onclick=()=>{L=b.dataset.l;$$('[data-l]').forEach(x=>x.classList.toggle('on',x===b));run()});run()};
+
+P.certs=()=>{const groups=[...new Set(Object.values(CERTS).map(c=>c[3]))];
+ app.innerHTML=`<div class="wrap" style="max-width:1100px">${head('Certification directory',`${Object.keys(CERTS).length} credentials`,'Certification = exam se validate hone wala credential. Certificate of completion = course poora karne ka proof. Training course = padhai; credential nahi. Koi bhi certification job ki guarantee nahi. “Looked up” date na ho to official page par recheck karein.')}<div class="filters"><input id="cq" type="search" placeholder="Search name or issuer…" aria-label="Search certifications"><select id="cg" aria-label="Field"><option value="">All fields</option>${groups.map(g=>`<option>${g}</option>`).join('')}</select><select id="cl" aria-label="Level"><option value="">All levels</option>${['Beginner','Intermediate','Advanced','Specialist','Vendor-specific'].map(g=>`<option>${g}</option>`).join('')}</select></div><div id="cc"></div></div>`;
+ const run=()=>{const q=$('#cq').value.toLowerCase(),g=$('#cg').value,l=$('#cl').value;$('#cc').innerHTML=groups.map(gr=>{const ids=Object.keys(CERTS).filter(i=>{const c=CERTS[i];return c[3]===gr&&(!g||g===gr)&&(!l||c[2]===l)&&(c[0]+c[1]).toLowerCase().includes(q)});return ids.length?`<h3 style="margin:30px 0 10px">${gr}</h3>${ids.map(certHTML).join('')}`:''}).join('')||'<p>No match.</p>'};$('#cq').oninput=$('#cg').onchange=$('#cl').onchange=run;run()};
+
+P.dashboard=()=>{const qz=Object.values(S.quiz),sc=qz.reduce((a,b)=>[a[0]+b[0],a[1]+b[1]],[0,0]),pct=Math.round(S.done.length/D.length*100);
+ const list=ids=>ids.map(i=>byId[i]).filter(Boolean).map(d=>`<li><a class="lk" href="#/d/${d.id}">${esc(d.name)}</a></li>`).join('')||'<li>Abhi kuch nahi</li>';
+ app.innerHTML=`<div class="wrap">${head('Student dashboard','Aapki learning','Sab data sirf isi browser me rehta hai. Koi login, koi server nahi.')}<div class="stats" style="margin:28px 0">${[[S.seen.length,'Domains explored'],[S.done.length,'Completed'],[sc[1]?Math.round(sc[0]/sc[1]*100)+'%':'—','Quiz score'],[streak(),'Day streak']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('')}</div><p>Overall progress: ${pct}%</p><div class="meter"><i style="width:${pct}%"></i></div>
+ <div class="grid" style="margin-top:26px">${CATS.map(c=>{const l=inCat(c.k),n=l.filter(d=>S.done.includes(d.id)).length;return`<div class="panel"><b>${c.short}</b><div class="meter"><i style="width:${n/l.length*100}%"></i></div><small>${n}/${l.length}</small></div>`}).join('')}</div>
+ <div class="grid" style="margin-top:26px">${[['Bookmarks',S.marks],['Completed',S.done],['Recently viewed',S.recent],['Quizzes taken',Object.keys(S.quiz)],['Saved notes',Object.keys(S.notes).filter(k=>S.notes[k])]].map(([n,a])=>`<div class="panel"><h3>${n}</h3><ul style="padding-left:18px;max-height:260px;overflow:auto">${list(a)}</ul></div>`).join('')}</div>
+ <p style="margin-top:30px"><button class="btn" id="wipe">Reset all progress</button></p></div>`;
+ $('#wipe').onclick=()=>{if(confirm('Saara progress, bookmarks aur notes delete karein?')){try{localStorage.removeItem(KEY)}catch(e){}S={seen:[],done:[],marks:[],recent:[],quiz:{},notes:{},days:[day(Date.now())],stages:[]};save();route()}}};
+P.nf=()=>{app.innerHTML='<div class="wrap"><h2>Page nahi mila</h2><p><a class="lk" href="#/explore">Domain explorer par jao</a></p></div>'};
+
+/* ---------- router, search, creator mode ---------- */
+let rv;
+function route(){cleanup.forEach(f=>f());cleanup=[];
+ const [path,query]=location.hash.replace(/^#\/?/,'').split('?'),[page,id]=path.split('/');
+ const name=page||'home';(P[name]&&name!=='nf'?P[name]:P.nf)(id,new URLSearchParams(query));
+ const h=$('h1',app)||$('h2',app);document.title=(name==='home'?'':h?.textContent+' · ')+'Ethical Pareek — Cyber Security Universe';
+ $$('#links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#/'+name));$('#links').classList.remove('open');$('#search').close();
+ scrollTo({top:0,behavior:'instant'});app.classList.remove('enter');void app.offsetWidth;app.classList.add('enter');
+ rv?.disconnect();if(!reduce){rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}));$$('.rv',app).forEach(el=>{el.classList.add('js-rv');rv.observe(el)})}
+ cur=0;if(document.body.classList.contains('creator'))show();onScroll()}
+function onScroll(){const m=document.documentElement.scrollHeight-innerHeight;$('#bar').style.transform=`scaleX(${m>0?scrollY/m:0})`;$('#top').hidden=scrollY<600}
+let cur=0;
+function show(){const s=$$('.doc .sec');if(s.length){cur=Math.max(0,Math.min(s.length-1,cur));s.forEach((e,i)=>e.classList.toggle('cur',i===cur));$('#creatorPos').textContent=`${cur+1} / ${s.length}`}else $('#creatorPos').textContent='Scroll'}
+function step(n){const s=$$('.doc .sec');if(s.length){cur+=n;show();s[cur].scrollIntoView({block:'start'})}else scrollBy({top:n*innerHeight*.8,behavior:reduce?'auto':'smooth'})}
+function creator(on){document.body.classList.toggle('creator',on);$('#creatorBar').hidden=!on;if(on){cur=0;show();scrollTo(0,0);document.documentElement.requestFullscreen?.().catch(()=>{})}else if(document.fullscreenElement)document.exitFullscreen()}
+function openSearch(){const s=$('#search');if(!s.open)s.showModal();$('#q').value='';$('#results').innerHTML='';$('#q').focus()}
+$('#q').oninput=e=>{const q=e.target.value.trim().toLowerCase();if(!q){$('#results').innerHTML='';return}
+ const hits=[...D.filter(d=>hay.get(d.id).includes(q)).sort((a,b)=>b.name.toLowerCase().startsWith(q)-a.name.toLowerCase().startsWith(q)).slice(0,12).map(d=>['#/d/'+d.id,d.name,'Domain']),
+ ...careers.filter(r=>r.name.toLowerCase().includes(q)).slice(0,4).map(r=>['#/career/'+r.id,r.name,'Career']),
+ ...Object.values(CERTS).filter(c=>c[0].toLowerCase().includes(q)).slice(0,4).map(c=>['#/certs',c[0],'Certification']),
+ ...gloss.filter(g=>(g.term+' '+g.full).toLowerCase().includes(q)).slice(0,5).map(g=>[find(g.dom)?'#/d/'+find(g.dom).id:'#/glossary',g.term+' — '+g.def,'Term'])];
+ $('#results').innerHTML=hits.map(([h,n,t])=>`<a href="${h}">${esc(n)}<span>${t}</span></a>`).join('')||'<p>No results.</p>'};
+$('#q').onkeydown=e=>{if(e.key==='Enter'){const a=$('#results a');if(a){$('#search').close();location.hash=a.getAttribute('href')}}};
+$('#results').onclick=e=>{if(e.target.closest('a'))$('#search').close()};
+$('#searchBtn').onclick=openSearch;$('#closeSearch').onclick=()=>$('#search').close();
+$('#menuBtn').onclick=e=>e.target.setAttribute('aria-expanded',$('#links').classList.toggle('open'));
+$('#creatorBtn').onclick=()=>creator(true);$('#creatorExit').onclick=()=>creator(false);$$('[data-step]').forEach(b=>b.onclick=()=>step(+b.dataset.step));
+$('#top').onclick=()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+$('.skip').onclick=e=>{e.preventDefault();app.focus()};
+addEventListener('keydown',e=>{if(e.target.matches('input,textarea,select')||e.ctrlKey&&e.key!=='k'||e.metaKey&&e.key!=='k')return;
+ if(e.key==='/'||(e.key==='k'&&(e.ctrlKey||e.metaKey))){e.preventDefault();openSearch()}
+ else if(e.key==='c'||e.key==='C')creator(!document.body.classList.contains('creator'));
+ else if(document.body.classList.contains('creator')&&!$('#search').open){if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();step(1)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();step(-1)}else if(e.key==='Escape')creator(false)}});
+addEventListener('scroll',onScroll,{passive:true});addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
