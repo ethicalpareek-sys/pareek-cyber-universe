@@ -242,13 +242,6 @@ Every domain, every concept, every roadmap — delivered with **Hinglish analogi
   <p><em>Because zero-build means zero friction.</em></p>
 </div>
 
-### ⚙️ Prerequisites
-
-> **Only a modern web browser.** Chrome · Firefox · Edge · Safari — any works.
-
-### 💻 Run Locally in 3 Steps
-
-```bash
 # 1️⃣ Clone the universe
 git clone https://github.com/ethicalpareek/pareek-cyber-universe.git
 
@@ -257,3 +250,76 @@ cd pareek-cyber-universe
 
 # 3️⃣ Launch — just open index.html!
 # Double-click index.html  OR  open with Live Server in VS Code
+<br/>
+
+<!-- ════════════════════ PROJECT STRUCTURE ════════════════════ -->
+
+<div align="center">
+  <h2>📂 <samp> PROJECT STRUCTURE </samp> 📂</h2>
+  <p><em>The beauty of a single-file architecture.</em></p>
+</div>
+
+pareek-cyber-universe/
+│
+├── 📄 index.html              # ⭐ THE ENTIRE UNIVERSE
+│     ├── 🎨 <style>           #    · Design system (CSS variables)
+│     ├── 🏗️ <body>            #    · Nav, main, footer, dialogs
+│     └── ⚡ <script>          #    · Router, 3D globe, CATALOGUE data
+│
+├── 📖 README.md               #    · You are here
+└── 📜 LICENSE                 #    · MIT License
+
+
+<br/>
+
+<!-- ════════════════════ ROADMAP ════════════════════ -->
+
+<div align="center">
+  <h2 id="-roadmap">🗺️ <samp> THE ROADMAP </samp> 🗺️</h2>
+  <p><em>Where we've been. Where we're going.</em></p>
+</div>
+
+<table align="center">
+<tr>
+<th align="left" width="80">Status</th>
+<th align="left" width="120">Version</th>
+<th align="left">Milestone</th>
+</tr>
+<tr><td>✅</td><td><code>v1.0</code></td><td>3D globe + hash router foundation</td></tr>
+<tr><td>✅</td><td><code>v1.1</code></td><td>Global search (<kbd>/</kbd>) + Creator Mode (<kbd>C</kbd>)</td></tr>
+<tr><td>✅</td><td><code>v1.2</code></td><td>Interactive SVG Knowledge Map</td></tr>
+<tr><td>✅</td><td><code>v1.3</code></td><td>Hinglish CATALOGUE data (foundation domains)</td></tr>
+<tr><td>🔨</td><td><code>v1.4</code></td><td>Complete all 6 domain categories</td></tr>
+<tr><td>⏳</td><td><code>v2.0</code></td><td>PWA + offline Service Worker</td></tr>
+</table>
+
+<br/>
+
+<!-- ════════════════════ CONNECT ════════════════════ -->
+
+<div align="center">
+  <h2>🌐 <samp> CONNECT WITH THE CREATOR </samp> 🌐</h2>
+  <p><em>Built with ❤️ &amp; ☕ by <strong>Ethical Pareek</strong></em></p>
+
+  <a href="https://github.com/ethicalpareek">
+    <img src="https://img.shields.io/badge/GitHub-ethicalpareek-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://ethicalpareek.github.io/pareek-cyber-universe/">
+    <img src="https://img.shields.io/badge/🌐_LIVE_SITE-pareek--cyber--universe-3ee6ff?style=for-the-badge&logo=google-chrome&logoColor=black" />
+  </a>
+</div>
+
+<br/>
+
+<!-- ════════════════════ FOOTER WAVE ════════════════════ -->
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3ee6ff,50:9a8cff,100:05070a&height=160&section=footer&text=Welcome%20to%20the%20Universe&fontSize=32&fontAlignY=72&animation=twinkling&fontColor=ffffff" width="100%" />
+
+  <sub>
+    <b>ETHICAL PAREEK · CYBER SECURITY UNIVERSE</b><br/>
+    Explore. Understand. Practice Responsibly. Master.<br/>
+    🔒 <i>Sirf apne ya written permission wale systems par practice karein.</i> 🔒
+  </sub>
+</div>
+```
