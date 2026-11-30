@@ -243,7 +243,7 @@ Every domain, every concept, every roadmap — delivered with **Hinglish analogi
 </div>
 
 # 1️⃣ Clone the universe
-git clone https://github.com/ethicalpareek/pareek-cyber-universe.git
+git clone https://github.com/ethicalpareek/pareek-cyber-universe
 
 # 2️⃣ Enter the folder
 cd pareek-cyber-universe
